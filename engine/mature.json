@@ -63,6 +63,16 @@
 }
 ]
 },
+"acertaindarkitem": {
+"checked": "2026-12-16",
+"mature": false,
+"watch": [
+{
+"site": "Crunchyroll",
+"url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item"
+}
+]
+},
 "acertainmagicalindex": {
 "checked": "2026-10-12",
 "mature": false,
@@ -397,6 +407,20 @@
 }
 ]
 },
+"areturnersmagicshouldbespecial": {
+"checked": "2026-12-16",
+"mature": false,
+"watch": [
+{
+"site": "Crunchyroll",
+"url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special"
+},
+{
+"site": "Bilibili TV",
+"url": "https://www.bilibili.tv/en/media/2090572"
+}
+]
+},
 "areyouok": {
 "checked": "2026-10-09",
 "mature": false,
@@ -534,6 +558,28 @@
 {
 "site": "Crunchyroll",
 "url": "https://www.crunchyroll.com/assassination-classroom"
+}
+]
+},
+"ataleofthesecretsaint": {
+"checked": "2026-12-16",
+"mature": false,
+"watch": [
+{
+"site": "Crunchyroll",
+"url": "https://www.crunchyroll.com/series/GT00371633"
+},
+{
+"site": "Bilibili TV",
+"url": "https://www.bilibili.tv/en/media/2431959"
+},
+{
+"site": "YouTube",
+"url": "https://www.youtube.com/playlist?list=PLFsBVQsxttbw"
+},
+{
+"site": "iQ",
+"url": "https://www.iq.com/album/1tnlbxdm3vt"
 }
 ]
 },
@@ -1181,6 +1227,16 @@
 {
 "site": "Niconico Video",
 "url": "https://ch.nicovideo.jp/anime-dandadan"
+}
+]
+},
+"dandivine": {
+"checked": "2026-12-16",
+"mature": false,
+"watch": [
+{
+"site": "Crunchyroll",
+"url": "https://www.crunchyroll.com/series/GT00385792/dandivine"
 }
 ]
 },
@@ -1948,6 +2004,16 @@
 }
 ]
 },
+"hinalogic": {
+"checked": "2026-12-16",
+"mature": false,
+"watch": [
+{
+"site": "YouTube",
+"url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl12grj-StM5rf3UOWjX_ZCg"
+}
+]
+},
 "hinalogicfromlucklogic": {
 "checked": "2026-10-20",
 "mature": false,
@@ -2652,6 +2718,20 @@
 }
 ]
 },
+"legendaryoverlordendlegendaryoverlord": {
+"checked": "2026-12-16",
+"mature": false,
+"watch": [
+{
+"site": "Tencent Video",
+"url": "https://v.qq.com/detail/s/sifd2an7kx2h9h8.html"
+},
+{
+"site": "WeTV",
+"url": "https://wetv.vip/play/gu8xnp9494amf21"
+}
+]
+},
 "legendofthetaiyiswordimmorta": {
 "checked": "2026-10-13",
 "mature": false,
@@ -2927,6 +3007,24 @@
 {
 "site": "YouTube",
 "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl36-wnIlkhEFYInNFa5RB1C"
+}
+]
+},
+"magicrepoman": {
+"checked": "2026-12-16",
+"mature": false,
+"watch": [
+{
+"site": "Crunchyroll",
+"url": "https://www.crunchyroll.com/series/GT00385867/magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest"
+},
+{
+"site": "Bilibili TV",
+"url": "https://www.bilibili.tv/en/media/2432615"
+},
+{
+"site": "YouTube",
+"url": "https://www.youtube.com/playlist?list=PLAzayY4fPdjw"
 }
 ]
 },
@@ -5125,6 +5223,24 @@
 {
 "site": "Netflix",
 "url": "https://www.netflix.com/title/81511191"
+}
+]
+},
+"worldsstrongestwitch": {
+"checked": "2026-12-16",
+"mature": false,
+"watch": [
+{
+"site": "Crunchyroll",
+"url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
+},
+{
+"site": "Bilibili TV",
+"url": "https://www.bilibili.tv/en/media/2432827"
+},
+{
+"site": "YouTube",
+"url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
 }
 ]
 },
