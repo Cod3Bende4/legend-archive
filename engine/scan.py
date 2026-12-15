@@ -8,7 +8,9 @@ retitled episodes; it keeps every first_seen date.
 
 Every run also reads the channel's members-only playlist and marks those uploads "locked": true, and reads the
 description of each compilation once ("cq") for a chapter list: "chap": [[seconds, episode], ...].
-Saves engine/scan/<name>.json: {name, url, channel, audio, scanned, last_full, uploads:[{id,t,d,first_seen,gone?,locked?,cq?,chap?}]}
+Every upload is also checked once ("rq") for a YouTube region restriction; one that cannot play in the viewer's
+country (config "viewer_country", default IN) gets "noregion": true and is never used, like a locked upload.
+Saves engine/scan/<name>.json: {name, url, channel, audio, scanned, last_full, uploads:[{id,t,d,first_seen,gone?,locked?,noregion?,rq?,cq?,chap?}]}
 """
 import datetime, json, os, subprocess, sys
 
@@ -24,6 +26,7 @@ DELTA_ITEMS = 150
 import re  # noqa: E402
 COMPILATION = re.compile(r"EP\s*\d+\s*[-~–]\s*(?:EP)?\s*\d+|合集|完整版|全集|collection|complete series|full season|all episodes", re.I)
 FULL_EVERY_DAYS = 30
+REGION_BATCH = 5000  # 100 API units
 
 
 def listing(url, limit=None, known=frozenset()):
@@ -83,6 +86,24 @@ def scan_channel(name, c, full):
             log(f"{name}: chapter backfill stopped: {e}")
     for v in new:
         v["cq"] = 1
+    if os.environ.get("YT_API_KEY"):  # region check, once per upload (up to REGION_BATCH a night for the backlog)
+        import ytapi
+        country = load("config.json").get("viewer_country", "IN")
+        todo = [v for v in uploads if "rq" not in v and not v.get("gone")][:REGION_BATCH]
+        try:
+            for i in range(0, len(todo), 50):
+                info = ytapi.details([v["id"] for v in todo[i:i + 50]])
+                for v in todo[i:i + 50]:
+                    v["rq"] = 1
+                    if v["id"] in info and ytapi.blocked_in(info[v["id"]]["region"], country):
+                        v["noregion"] = True
+                    else:
+                        v.pop("noregion", None)
+        except Exception as e:
+            log(f"{name}: region check stopped: {e}")
+        n = sum(1 for v in uploads if v.get("noregion") and not v.get("gone"))
+        if n:
+            log(f"{name}: {n} uploads not playable in {country}")
     locked = set()
     if os.environ.get("YT_API_KEY"):  # every run: early-access videos turn free, new ones get locked
         import ytapi

@@ -42,10 +42,21 @@
    "audio": "original+en-subs",
    "origin": "CN"
   },
-  "AniOneAsia": {
-   "url": "https://www.youtube.com/@AniOneAsia",
+  "VizMedia": {
+   "url": "https://www.youtube.com/@vizmedia",
+   "audio": "original+en-subs",
+   "origin": "JP"
+  },
+  "TMSEntertainment": {
+   "url": "https://www.youtube.com/channel/UCzGf0DdUJVrsbcWL3e_tK1Q",
+   "audio": "original+en-subs",
+   "origin": "JP"
+  },
+  "NozomiEntertainment": {
+   "url": "https://www.youtube.com/@nozomient",
    "audio": "original+en-subs",
    "origin": "JP"
   }
- }
+ },
+ "viewer_country": "IN"
 }

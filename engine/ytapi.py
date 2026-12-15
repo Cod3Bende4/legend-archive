@@ -49,6 +49,12 @@ def get(endpoint, **params):
             raise
 
 
+def blocked_in(region, country):
+    """True when a video's regionRestriction keeps it from playing in the viewer's country."""
+    c = country.upper()
+    return c in (region.get("blocked") or []) or ("allowed" in region and c not in (region.get("allowed") or []))
+
+
 def channel(url):
     """(channel_id, title, uploads_playlist_id) from a youtube.com/@handle or /channel/UC... URL."""
     m = re.search(r"/channel/(UC[\w-]{22})", url)
@@ -82,7 +88,8 @@ def details(ids):
             out[it["id"]] = dict(d=iso_seconds(it["contentDetails"].get("duration")),
                                  views=int(st.get("viewCount", 0) or 0), likes=int(st.get("likeCount", 0) or 0),
                                  title=it["snippet"].get("title", ""), description=it["snippet"].get("description", ""),
-                                 tags=it["snippet"].get("tags", []))
+                                 tags=it["snippet"].get("tags", []),
+                                 region=it["contentDetails"].get("regionRestriction") or {})
     return out
 
 

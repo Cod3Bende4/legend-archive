@@ -191,7 +191,7 @@ def official_series(genre, PAL, split_title, meta=None):
         cname = re.sub(r"\s*-\s*(get|chinese).*$", "", s.get("channel") or s["name"], flags=re.I).strip()
         corig = cands.get(s["name"], {}).get("origin", "CN")
         for v in s.get("uploads", []):
-            if v.get("gone"):
+            if v.get("gone") or v.get("noregion"):  # deleted, or not playable in the viewer's country
                 continue
             if v.get("locked"):  # on the channel's members-only playlist
                 locked.add(v["id"])
