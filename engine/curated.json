@@ -3124,13 +3124,15 @@
 "dontgiveup": {
 "name": "Don't Give Up!",
 "completed": false,
-"note": "Wuliao Jiu Wanjie (无聊就完结); MAL score seen on myanimepulse.com mirror of MAL 59012: 7.06 from 1,286 users; Shengying Animation, 24 eps (Jul 2024), finished; key shows 12 free uploads with 11 missing (gated, likely members-only), so not fully covered",
+"note": "members-only: 11 of 24 episodes locked/missing in a finished show; Wuliao Jiu Wanjie (无聊就完结); MAL score seen on myanimepulse.com mirror of MAL 59012: 7.06 from 1,286 users; Shengying Animation, 24 eps (Jul 2024), finished; key shows 12 free uploads with 11 missing (gated, likely members-only), so not fully covered",
 "origin": "CN",
 "checked": "2026-12-16",
 "checked_eps": 12,
 "rating": 7.1,
 "rating_src": "MAL",
-"summary": "Men Ke is an office worker who learns that boredom could literally kill her, so she has to keep herself entertained to survive. Ya Sen, a well-meaning but clumsy alien hero, appoints himself her helper and drags her through a series of extreme entertainment schemes, from skydiving to stranger stunts, while the two grow closer."
+"summary": "Men Ke is an office worker who learns that boredom could literally kill her, so she has to keep herself entertained to survive. Ya Sen, a well-meaning but clumsy alien hero, appoints himself her helper and drags her through a series of extreme entertainment schemes, from skydiving to stranger stunts, while the two grow closer.",
+"members": true,
+"members_checked": "2026-12-16"
 },
 "greatdoctormissnine": {
 "name": "Great Doctor Miss Nine",
@@ -7473,10 +7475,12 @@
 "origin": "CN",
 "name": "A Mortal's Journey: The Beginning",
 "completed": false,
-"note": "likely a re-upload of Fanren Xiu Xian Zhuan first season (2020, Original Force, 17 eps on MAL, MAL 7.75 from 3184 users on mirror) under the title The Beginning, i.e. a probable duplicate of amortalsjourney; not rated because identity is unconfirmed; 10 eps uploaded, 6 more locked for members",
+"note": "members-only: 6 episodes locked; likely a re-upload of the 2020 first season that amortalsjourneytoimmortalityremake already covers; likely a re-upload of Fanren Xiu Xian Zhuan first season (2020, Original Force, 17 eps on MAL, MAL 7.75 from 3184 users on mirror) under the title The Beginning, i.e. a probable duplicate of amortalsjourney; not rated because identity is unconfirmed; 10 eps uploaded, 6 more locked for members",
 "summary": "Han Li is a poor farm boy with no special talent who unexpectedly lands a place as a disciple in a small martial sect. Starting at the very bottom, he relies on caution, hard work and a mysterious green vial to make progress, setting out on a long and perilous road toward immortal cultivation.",
 "checked": "2026-12-16",
-"checked_eps": 10
+"checked_eps": 10,
+"members": true,
+"members_checked": "2026-12-16"
 },
 "时光代理人英都篇": {
 "origin": "CN",
