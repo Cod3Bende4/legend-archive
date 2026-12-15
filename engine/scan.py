@@ -47,6 +47,21 @@ def listing(url, limit=None, known=frozenset()):
     return j, items
 
 
+BOILER = re.compile(r"made\s*by\s*bilibili|iqiyi|animation|anime|multi\s*-?sub|eng\s*-?sub|eng\s*-?dub|english|"
+                    r"\bfull\b|\bnew\b|\bep\s*\d*|\bs\d+|season|collection|subscribe|#\w+", re.I)
+
+
+def latin(t):
+    """Latin letters in a title, channel boilerplate (Made By Bilibili, Multi Sub, EP01, #hashtags) left out."""
+    return len(re.findall(r"[A-Za-z]", BOILER.sub(" ", t or "")))
+
+
+def keep_title(old, new):
+    """Keep a known video's old title when the new one drops most of its English (Bilibili and iQIYI retitled
+    years of uploads into Chinese only), so the series keeps its English name, key and curation."""
+    return bool(old and new and old != new and latin(old) >= 6 and latin(new) * 2 < latin(old))
+
+
 def scan_channel(name, c, full):
     path = os.path.join(OUT, name + ".json")
     old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else None
@@ -63,7 +78,13 @@ def scan_channel(name, c, full):
         seen = {v["id"] for v in items}
         for v in items:  # refresh titles/durations of known videos
             if v["id"] in known:
-                known[v["id"]].update(t=v.get("t") or known[v["id"]].get("t"), d=v.get("d") or known[v["id"]].get("d"))
+                k = known[v["id"]]
+                if keep_title(k.get("t"), v.get("t")):  # channel swapped an English title for a Chinese-only one
+                    k["t_new"] = v["t"]
+                else:
+                    k["t"] = v.get("t") or k.get("t")
+                    k.pop("t_new", None)
+                k["d"] = v.get("d") or k.get("d")
                 known[v["id"]].pop("gone", None)
         gone = 0
         for vid, v in known.items():
