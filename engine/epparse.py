@@ -64,7 +64,7 @@ def split_season(name):
 PROMO_BR = re.compile(r"【[^】]*(?:subscribe|join|member|watch|fantasy|fighting|history|cultivation|novel|passionate|martial arts|"
                       r"made by bilibili|eng ?sub|eng ?dub|english dub|multi ?sub|season ended|limited free|get app|4k|free|highlight|"
                       r"complete series|all episodes)[^】]*】", re.I)
-OTHER_LANG = re.compile(r"JPDUB|FRDUB|ESDUB|PTDUB|日配|中配|【中字】|\[中字\]|中字|Épisode|Episodio|Folge", re.I)
+OTHER_LANG = re.compile(r"\b(hindi|tamil|telugu|bengali|malayalam|kannada|marathi)\b|JPDUB|FRDUB|ESDUB|PTDUB|日配|中配|【中字】|\[中字\]|中字|Épisode|Episodio|Folge", re.I)
 FULL = re.compile(r"all episodes|complete series|full season|\bcollection\b|chapter one|全集", re.I)
 CN2EN = {}
 
