@@ -63,7 +63,7 @@ def scan_channel(name, c, full):
         seen = {v["id"] for v in items}
         for v in items:  # refresh titles/durations of known videos
             if v["id"] in known:
-                known[v["id"]].update(t=v["t"] or known[v["id"]]["t"], d=v["d"] or known[v["id"]]["d"])
+                known[v["id"]].update(t=v.get("t") or known[v["id"]].get("t"), d=v.get("d") or known[v["id"]].get("d"))
                 known[v["id"]].pop("gone", None)
         gone = 0
         for vid, v in known.items():
