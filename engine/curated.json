@@ -1806,10 +1806,12 @@
 "completed": true,
 "quality": "quality",
 "summary": "In this world, public belief grants powers: if enough people think someone can fly, they can, and heroes are ranked by a constantly updated trust score. Lin Ling, a recently fired office worker, is pushed into impersonating the popular hero Nice after the real one dies. Borrowing a stranger's fame and powers, he has to decide whether he can earn people's trust as himself.",
-"checked": "2026-09-30",
-"checked_eps": 24,
+"checked": "2026-12-16",
+"checked_eps": 18,
 "anim": 5,
-"anim_note": "Bilibili original, mixed 2D/3D styles widely praised"
+"anim_note": "Bilibili original, mixed 2D/3D styles widely praised",
+"members_checked": "2026-12-16",
+"note": "EP3, 10, 14, 15, 19, 20 (the 6 missing eps) are free in live key 凸变英雄x under Chinese titles (Tubian Yingxiong X); proposed merge 凸变英雄x into tobeherox gives a free EP1-24 run"
 },
 "jojosbizarreadventure": {
 "name": "JoJo's Bizarre Adventure",
@@ -6474,7 +6476,7 @@
 "origin": "CN",
 "name": "Shadows of the Void (Cantonese)",
 "completed": false,
-"note": "duplicate of shadowsofthevoid, Cantonese audio; no rating found",
+"note": "duplicate of 虚无边境 (formerly shadowsofthevoid), Cantonese audio; no rating found",
 "hide": true,
 "checked": "2026-09-30",
 "checked_eps": 12
@@ -7069,12 +7071,14 @@
 "completed": false,
 "rating": 8.8,
 "rating_src": "Anime-Planet x2",
-"note": "Anime-Planet 4.408 of 5 from 7598 votes (S1 page; studios Studio LAN, Pb Animation, HuaMei); S3 airing since Aug 2026 (part 1 12 eps, part 2 due 2027); upload count may be incomplete",
+"note": "starts mid-story: S1 not playable in India (S1 episodes, EP1-11, S1-S2 and S1-S3 part 1 compilations all region-blocked; no live key holds S1; former key modlive had S1). The key's 'Season 2' is the SP2 chibi shorts (Shiguang Dailiren Xiao Juchang 2), real S2 is also region-blocked. Anime-Planet 4.408 of 5 from 7598 votes (S1 page; studios Studio LAN, Pb Animation, HuaMei); S3 part 1 12 eps aired, part 2 due 2027",
 "summary": "Cheng Xiaoshi and Lu Guang run a small photo studio called Time Photo Studio that secretly takes on unusual requests. Using their powers, Cheng can enter a photo and live through the twelve hours after it was taken in the body of the photographer, while Lu guides him from outside. Their strict rule is never to change the past, a rule that proves hard to keep.",
-"checked": "2026-10-05",
-"checked_eps": 31,
+"checked": "2026-12-16",
+"checked_eps": 16,
 "anim": 5,
-"anim_note": "Haoliners / Studio LAN, widely praised; AP reviews call the visuals smooth and striking"
+"anim_note": "Haoliners / Studio LAN, widely praised; AP reviews call the visuals smooth and striking",
+"hide": true,
+"midstory_checked": "2026-12-16"
 },
 "luoli": {
 "origin": "CN",
@@ -7241,11 +7245,11 @@
 "origin": "CN",
 "name": "Raccoon Town in Phone",
 "completed": false,
-"note": "Shouji Li de Huanxiong Xiao Zhen; MAL 48899 and 50292: 2 seasons of 26 short eps (2021-22, TthunDer Animation), both not yet scored; Anime-Planet had under 1 vote; members-only: free EP1-4 compilation plus a few, most episodes locked; no rating found",
+"note": "Shouji Li de Huanxiong Xiao Zhen; MAL 48899 and 50292 (seen on myanimepulse): 2 seasons of 26 short eps (2021, TthunDer Animation), both still unscored; members-only: 21 eps locked, only 28 free uploads; no rating found",
 "summary": "Inside people's mobile phones lives a town of small animals who keep the devices running and messages flowing. This raccoon town has its own police station, hospitals and entertainment venues, and the series follows its residents through the everyday work, culture and festivals of their miniature society.",
 "checked": "2026-12-16",
-"checked_eps": 11,
-"members_checked": "2026-10-06",
+"checked_eps": 28,
+"members_checked": "2026-12-16",
 "members": true
 },
 "jojosbizarreadventurephantomblood": {
@@ -11825,9 +11829,11 @@
 "origin": "JP",
 "completed": false,
 "summary": "In Academy City, a city of psychic students, a small squad called Item handles dirty jobs for the city's hidden underworld. Led by the fearsome Level 5 Shizuri Mugino, the four girls take on assassinations and covert missions while dealing with rival dark-side groups and each other.",
-"note": "Toaru Anbu no Item (A Certain Item of Dark Side), spin-off of A Certain Magical Index with its own story. Fall 2026 TV anime, still airing; 3 eps uploaded. No rating found.",
+"note": "Toaru Anbu no Item (A Certain Item of Dark Side), spin-off of A Certain Magical Index with its own story; MAL 7.36 from 3,711 users (myanimepulse MAL mirror); MAL 61014; J.C.Staff, Fall 2026, 11 eps listed, still airing; 9 eps uploaded",
 "checked": "2026-12-16",
-"checked_eps": 3
+"checked_eps": 9,
+"rating": 7.36,
+"rating_src": "MAL"
 },
 "worldsstrongestwitch": {
 "name": "The World's Strongest Witch",
@@ -12462,6 +12468,1028 @@
 "checked": "2026-12-16",
 "summary": "In a world where everyone contracts beast companions, most people tame cute and harmless pets. The lead instead forms a contract with a forbidden beast whose attacks ignore defense. The series follows how this dangerous partner lets him grow stronger and stand out from everyone else.",
 "note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles. ai_check: not set."
+},
+"talesofherdinggods": {
+"name": "Tales of Herding Gods",
+"rating": 8.8,
+"rating_src": "Anime-Planet x2",
+"anim": 4,
+"anim_note": "known: Bilibili 3D, polished cinematic look across the run",
+"summary": "Qin Mu is an orphan raised in a village of eccentric, disabled elders in the Great Ruins, a wasteland where monsters come out after dark. Each elder is secretly a master of some art, and they teach him everything they know. When he grows up, Qin Mu leaves the Ruins to see the outside world and uncover the truth about his origins and the gods that rule it.",
+"origin": "CN",
+"completed": false,
+"note": "carried over from former key taleofherdinggod; Mushen Ji (牧神记); Anime-Planet 4.378 of 5 from 165 votes; still airing; uploads EP1-112; lock shows gated uploads, members-only status not rechecked; former hidden copy 牧神记 was an EP1-100 compilation",
+"checked": "2026-12-16",
+"checked_eps": 112
+},
+"本身陰陽丹神傳承者炉中燃尽神魔渐隐": {
+"name": "Supreme Alchemy",
+"origin": "CN",
+"hide": true,
+"note": "duplicate of supremealchemy: Dan Dao Zhizun (丹道至尊) single full compilation upload (22h46m, longer than the target's 16h55m, may reach later eps); title is a hook line",
+"checked": "2026-12-16",
+"checked_eps": 1
+},
+"逆天邪神": {
+"name": "Against the Gods",
+"origin": "CN",
+"hide": true,
+"note": "duplicate of againstthegods: Ni Tian Xie Shen EP01-60 single compilation (S1 arcs plus Nian Fan, continuous numbering), episodes already in the target",
+"checked": "2026-12-16",
+"checked_eps": 60
+},
+"shorts": {
+"name": "The Land of Miracles",
+"origin": "CN",
+"hide": true,
+"note": "livestream replay of Shen Lan Qi Yu Wushuang Zhu (神澜奇域无双珠) EP1-45 compilation; duplicate of landofmiracles; parse-accident key",
+"checked": "2026-12-16",
+"checked_eps": 45
+},
+"少年歌行血染天启篇": {
+"name": "Great Journey of Teenagers",
+"origin": "CN",
+"hide": true,
+"note": "duplicate of greatjourneyofteenagers: Shaonian Ge Xing: Xue Ran Tianqi Pian (少年歌行 血染天启篇) EP1-26 full compilation = Great Journey of Teenagers S4, which the target already covers; not The Young Brewmaster's Adventure (that is 少年白马醉春风, Shaonian Baima Zui Chunfeng)",
+"checked": "2026-12-16",
+"checked_eps": 26
+},
+"无聊就完结": {
+"merge_into": "dontgiveup",
+"note": "Wuliao Jiu Wanjie (无聊就完结) = Don't Give Up!; Chinese-titled S1 EP4-24 uploads, same numbering, may fill the target's members-only gaps",
+"checked": "2026-12-16",
+"checked_eps": 19
+},
+"回铭之烽火三月": {
+"name": "Back to the Great Ming",
+"origin": "CN",
+"rating": 7.2,
+"rating_src": "MAL",
+"completed": false,
+"summary": "High school student Zheng Shaopeng nods off during a history lesson and wakes up as Yang Lin, a penniless scholar living in the dynasty he was just reading about. With war closing in on his town, he puts his modern knowledge to work against corrupt officials and invading enemies while trying to survive in a dangerous past.",
+"note": "Hui Ming zhi Fenghuo San Yue (回铭之烽火三月); MAL 7.16 from 358 users (myanimepulse MAL mirror); Wonder Cat Animation, 16 eps (2024), finished; this key has EP2-16 (EP1 missing), some uploads flagged gated; Bilibili also posted an ENGSUB full compilation on 2026-10-31 (other key?)",
+"checked": "2026-12-16",
+"checked_eps": 15
+},
+"pvbosstheunparalleledblackwhite": {
+"name": "The Unparalleled Black & White",
+"rating": 6.6,
+"rating_src": "Anime-Planet x2",
+"summary": "Two young demons work, reluctantly and lazily, for an organization that claims to keep the balance between the worlds of the living and the dead by hunting humans. What begins as a workplace comedy about their slacking and odd assignments gradually turns toward action and drama, as the pair are drawn into conflicts that reveal more about their pasts and the organization they serve.",
+"origin": "CN",
+"completed": false,
+"note": "carried over from former key unparalleledblackwhite; Heibai Wushuang (黑白无双); Anime-Planet 3.32 of 5 from 176 votes (S1 entry); this key has S1 EP1-12 and S2 EP1-12; S3 (final, finished 2021) not uploaded here; parse-accident key name",
+"checked": "2026-12-16",
+"checked_eps": 24
+},
+"pvfairiesalbumstheadventureofaghostdoctor": {
+"merge_into": "fairiesalbums",
+"note": "Bai Yao Pu (百妖谱) S1 EP1-12 with ENG SUB, same numbering as target S1, can fill its members-only gaps",
+"checked": "2026-12-16",
+"checked_eps": 12
+},
+"ost": {
+"merge_into": "nodoubtinus",
+"note": "Liang Bu Yi (两不疑) S1 EP2-24 (2021), same numbering as target S1; parse-accident key name",
+"checked": "2026-12-16",
+"checked_eps": 20
+},
+"笼中人": {
+"name": "Caged Character",
+"summary": "Fei Xingkong and Si Rui suddenly discover that they are trapped inside a comic, a world that keeps rewriting itself at the whim of an all-powerful author. The pair try to find their way back to reality while resisting the author's control, in a story that mixes suspense, comedy and romance.",
+"origin": "CN",
+"completed": true,
+"note": "carried over from former key cagedcharacter; Long Zhong Ren (笼中人); no rating found (Anime-Planet 3.597 of 5 from only 13 votes); 16 eps (2024), finished; this key is the EP1-16 full ENGSUB compilation",
+"checked": "2026-12-16",
+"checked_eps": 16
+},
+"虚无边境": {
+"name": "Shadows of the Void",
+"rating": 6.9,
+"rating_src": "Anime-Planet x2",
+"summary": "Monsters are spilling out of the Xuwu region, and only people chosen by fate can hold back the disaster. As war spreads across the Shazhou frontier, Coral, a mysterious woman from that feared land who refuses the destiny set for her, crosses paths with Yu Jia, commander of humanity's united forces.",
+"origin": "CN",
+"completed": false,
+"note": "carried over from former key shadowsofthevoid; Xuwu Bianjing (虚无边境); Anime-Planet 3.43 of 5 from 16 votes; Winsing Animation, 13 eps (2024); this key has EP2-13 only (EP1 missing)",
+"checked": "2026-12-16",
+"checked_eps": 12
+},
+"嗜谎之神": {
+"merge_into": "godofdeception",
+"note": "Shi Huang Zhi Shen (嗜谎之神) = God of Deception, EP1-13 (ENG SUB CC), same numbering",
+"checked": "2026-12-16",
+"checked_eps": 13
+},
+"成也萧河": {
+"name": "To Be Winner",
+"summary": "Selene was once at the top of the competitive gaming world before she lost everything. Unsure of who she is anymore, she meets Hunter in an online game, a player who is popular, kind and generous in all the ways she no longer feels she is. Together they chase a championship and a romance while real-life pressures keep getting in the way.",
+"origin": "CN",
+"completed": true,
+"note": "carried over from former key tobewinner; Cheng Ye Xiao He (成也萧河); no rating found (Anime-Planet For the Win! has too few votes); this key is the EP1-16 FULL compilation, covering the run",
+"checked": "2026-12-16",
+"checked_eps": 16
+},
+"紫禁御喵房": {
+"name": "Paws & Palaces",
+"origin": "CN",
+"completed": true,
+"summary": "Six royal cats live a seemingly idle life in the Forbidden City, but secretly they guard Wuhua, a world formed from the memories held in its cultural relics. When a destructive force called Black Owl threatens that world, the cats slip inside to stop him before the history they protect is wiped out.",
+"note": "Zi Jin: Yu Miao Fang (紫禁·御喵房); Colored Pencil Animation, 16 eps (Dec 2025 to Mar 2026), finished; this key is the Multi Sub EP01-16 compilation; no rating found (MAL not yet scored on myanimepulse mirror, no Anime-Planet result)",
+"checked": "2026-12-16",
+"checked_eps": 16
+},
+"从姑获鸟开始之龙城风云": {
+"name": "Purgatory Walkers",
+"origin": "CN",
+"rating": 6.8,
+"rating_src": "MAL",
+"completed": false,
+"summary": "Li Yan is a gifted martial artist with a terminal illness and only months left to live. A stranger calling himself Tapir offers him a way out: enter a strange world grown from a mysterious fruit tree and complete a series of deadly tasks. Fighting his way through ring matches and conspiracies there, Li Yan hopes to win back his life.",
+"note": "Cong Guhuoniao Kaishi zhi Longcheng Fengyun (从姑获鸟开始之龙城风云); MAL 6.76 from 128 users (myanimepulse MAL mirror); Wonder Cat Animation and Left Pocket Studio, 16 eps (2024), finished; first season, not mid-story; this key has EP2-16 minus 2 (EP1 missing, some eps were members-first); Bilibili posted an ENGSUB full compilation 2026-11-06 (other key?)",
+"checked": "2026-12-16",
+"checked_eps": 13
+},
+"七侯笔录": {
+"name": "Spirits in Chinese Brushes",
+"origin": "CN",
+"rating": 7.1,
+"rating_src": "MAL",
+"completed": true,
+"summary": "Luo Zhongxia, an ordinary college student, unexpectedly inherits the Qinglian brush once owned by the poet Li Bai, along with the spirit living inside it. Brush spirits grant great power, and rival groups begin hunting him for his. He only wants to give the brush up and stay out of trouble, but the fight keeps pulling him in.",
+"note": "Qi Hou Bilu (七侯笔录); MAL 7.12 from 565 users (myanimepulse MAL mirror); L2Studio, 12 eps (2023-24), finished; Lv.99 Animation Club uploads EP1-12 MultiSub (also a full-version compilation)",
+"checked": "2026-12-16",
+"checked_eps": 12
+},
+"抚剑横空一气荡苍穹不死不灭成鸿蒙大妖道万界奇缘": {
+"name": "The Legendary Monster Emperor",
+"origin": "CN",
+"hide": true,
+"note": "duplicate of legendarymonsteremperor: Wan Jie Qi Yuan (万界奇缘) EP1-40 single compilation (3h18m vs target 5h06m, likely trimmed)",
+"checked": "2026-12-16",
+"checked_eps": 40
+},
+"你的人生是我来迟了": {
+"name": "1st Kiss",
+"origin": "CN",
+"rating": 6.5,
+"rating_src": "MAL",
+"completed": true,
+"summary": "At his mother's funeral, the boy Gu Chi has no one willing to take him in, until Jiang Lan steps up and raises him as his big sister. Years later he is a rookie model, she is a top supermodel, and his feelings for her have grown into love. Whether their age gap and history will keep them apart is the question.",
+"note": "Ni de Rensheng Shi Wo Lai Chi Le (你的人生是我来迟了); MAL 6.48 from 152 users (myanimepulse MAL mirror); Painted Blade Studio, 16 eps (2023), finished; this key is the EP1-16 ENGSUB compilation; lock flags gated uploads, members-only status not rechecked",
+"checked": "2026-12-16",
+"checked_eps": 16
+},
+"戏精宿舍": {
+"name": "Roommates",
+"rating": 6.7,
+"rating_src": "Anime-Planet x2",
+"origin": "CN",
+"completed": false,
+"summary": "Roommates follows eight college students sharing dorm life at a Chinese university. Between late-night chats after lights out, shared meals, birthdays and campus events, they deal with friendship, crushes and the question of what kind of adults they want to become.",
+"note": "carried over from former key roommates; Xijing Sushe (戏精宿舍); Anime-Planet 3.35 of 5 from 27 votes; Yofox Culture, 12 eps (2024), finished; this key has EP2-12 (EP1 missing)",
+"checked": "2026-12-16",
+"checked_eps": 11
+},
+"凸变英雄x": {
+"merge_into": "tobeherox",
+"note": "Tubian Yingxiong X; holds free EP3, 10, 14, 15, 19, 20 of To Be Hero X (Chinese-titled uploads), exactly the eps missing from tobeherox; proposed merge",
+"checked": "2026-12-16",
+"checked_eps": 6,
+"name": "To Be Hero X",
+"origin": "CN",
+"season_as": 1
+},
+"限时免费逆天邪神年番": {
+"merge_into": "againstthegods",
+"season_as": 2,
+"note": "Ni Tian Xie Shen Nian Fan (逆天邪神 年番) EP56-64 limited-free uploads = Against the Gods II; newer than target's checked 56 eps",
+"checked": "2026-12-16",
+"checked_eps": 7
+},
+"godtroublesmeclip": {
+"merge_into": "godtroublesme",
+"note": "Hanhua Riji (汉化日记) S1 EP3-12 full episodes with ENG SUB (not clips despite key name), same S1 numbering",
+"checked": "2026-12-16",
+"checked_eps": 10
+},
+"furiousyamaclip": {
+"name": "The Furious Yama",
+"rating": 6.5,
+"rating_src": "MAL",
+"summary": "Xiao Luo has just become the new Yama, the god who judges the dead, but she has one big problem: she is terrified of ghosts. To rule the underworld properly she has to face her fears, and her daily life among spirits, demons and underworld officials becomes a string of comic mishaps.",
+"origin": "CN",
+"completed": false,
+"note": "carried over from former key furiousyama; Da Wang Bu Gaoxing (大王不高兴); MAL 6.47 from 1,071 users (myanimepulse MAL mirror, season 1); this key has S1 EP1-12 full short episodes with ENG SUB (not clips despite key name); S2 not uploaded (members-only)",
+"checked": "2026-12-16",
+"checked_eps": 12
+},
+"太古神尊": {
+"name": "Primeval Overlord",
+"summary": "The supreme prince of the Spirit Realm is murdered in a plot against him and reborn as a lowly servant in the mortal world. Drawing on the power and knowledge of his former life, he climbs through the ranks of martial cultivation, facing the enemies around him while working to uncover the conspiracy that ended his old life.",
+"origin": "CN",
+"completed": false,
+"note": "carried over from former key primevaloverlord; Taigu Shenzun (太古神尊); no rating found; 2026, ongoing; this key has EP2-7 (EP1 missing)",
+"checked": "2026-12-16",
+"checked_eps": 6
+},
+"sonicx-dub": {
+"name": "Sonic X (English Dub)",
+"origin": "JP",
+"rating": 6.66,
+"rating_src": "MAL",
+"completed": false,
+"note": "MAL 6.66 from 53,918 users (myanimepulse MAL mirror); MAL 1816; 78 eps (2003-2006, TMS); 77 of 78 dub eps uploaded, 1 missing",
+"summary": "Sonic the Hedgehog and his friends are thrown from their own world to Earth by an accidental Chaos Control blast. Stranded, Sonic befriends a boy named Chris Thorndyke while the group searches for the Chaos Emeralds that could send them home, racing to stop the scheming Dr. Eggman from using the emeralds first.",
+"checked": "2026-12-16",
+"checked_eps": 77
+},
+"godmars": {
+"name": "God Mars",
+"origin": "JP",
+"rating": 6.68,
+"rating_src": "MAL",
+"completed": true,
+"note": "MAL 6.68 from 872 users (myanimepulse MAL mirror); MAL 3399 Rokushin Gattai GodMars; 64 eps (1981-82, Tokyo Movie Shinsha); all 64 uploaded",
+"summary": "Takeru Myojin was sent to Earth as a baby by the Gishin empire, carrying a giant robot meant to destroy the planet. Raised by human parents, he instead joins Earth's defense team Crasher Squad and uses the robot Gaia, which combines with five others into God Mars, to fight the invaders and his own long-lost twin brother.",
+"checked": "2026-12-16",
+"checked_eps": 64
+},
+"newtetsujin28": {
+"name": "New Tetsujin 28",
+"origin": "JP",
+"rating": 6.99,
+"rating_src": "MAL",
+"completed": true,
+"note": "MAL 6.99 from 991 users (myanimepulse MAL mirror); MAL 4208 Taiyou no Shisha Tetsujin 28-gou (The New Adventures of Gigantor); 51 eps (1980-81, Tokyo Movie Shinsha); all 51 uploaded",
+"summary": "Young Shotaro Kaneda controls Tetsujin 28, a giant remote-controlled robot built by his late father. Working with the police and a team of scientists, he pilots the robot against criminals, rogue machines and alien threats, while trying to keep the powerful controller out of the wrong hands.",
+"checked": "2026-12-16",
+"checked_eps": 51
+},
+"catseye": {
+"name": "Cat's Eye",
+"origin": "JP",
+"rating": 7.26,
+"rating_src": "MAL",
+"completed": false,
+"note": "MAL 7.26 from 8,546 users (myanimepulse MAL mirror); MAL 2043; 1983-85 TV series (Tokyo Movie Shinsha), 73 eps over 2 seasons; only S1 (36 eps) uploaded",
+"summary": "The three Kisugi sisters run a cafe called Cat's Eye by day and work as a notorious team of art thieves by night. They steal paintings that once belonged to their missing father, hoping the trail leads to him, while the detective chasing them happens to be the boyfriend of the middle sister, Hitomi.",
+"checked": "2026-12-16",
+"checked_eps": 36
+},
+"sherlockhound-dub": {
+"name": "Sherlock Hound (English Dub)",
+"origin": "JP",
+"rating": 7.42,
+"rating_src": "MAL",
+"completed": true,
+"note": "MAL 7.42 from 4,908 users (myanimepulse MAL mirror); MAL 1972 Meitantei Holmes; 26 eps (1984-85, TMS, several eps directed by Hayao Miyazaki); all 26 dub eps uploaded",
+"summary": "In a Victorian London populated by anthropomorphic dogs, the brilliant detective Sherlock Hound and his friend Dr. Watson take on baffling cases. Their most persistent opponent is the gentleman criminal Professor Moriarty, whose elaborate schemes and inventions lead to chases by car, airship and submarine.",
+"checked": "2026-12-16",
+"checked_eps": 26
+},
+"saintseiyathelostcanvas": {
+"name": "Saint Seiya: The Lost Canvas",
+"origin": "JP",
+"rating": 8.01,
+"rating_src": "MAL",
+"completed": false,
+"anim": 4,
+"anim_note": "known: TMS OVA production, polished and consistent fight animation",
+"note": "MAL 8.01 from 64,551 users (myanimepulse MAL mirror); MAL 6171 (chapter 1, 13 OVA eps, 2009); chapter 2 MAL 9130 8.12 from 48,435 users (13 eps, 2011); TMS; 26 eps exist, 25 uploaded (1 missing)",
+"summary": "In the eighteenth century, the orphans Tenma and Alone grow up as close friends in an Italian village. Their paths split when Tenma becomes a Saint who fights for the goddess Athena, while gentle Alone is chosen as the vessel of Hades, god of the underworld, who plans to paint the whole world into a canvas of death.",
+"checked": "2026-12-16",
+"checked_eps": 25
+},
+"spaceadventurecobra": {
+"name": "Space Adventure Cobra",
+"origin": "JP",
+"rating": 7.69,
+"rating_src": "MAL",
+"completed": false,
+"anim": 3,
+"anim_note": "known: Tokyo Movie Shinsha 1982 TV, Osamu Dezaki direction, stylish but limited animation",
+"note": "MAL 7.69 from 8,390 users (myanimepulse MAL mirror); MAL 2451 Space Cobra; 31 eps (1982-83, Tokyo Movie Shinsha); only EP1-14 uploaded",
+"summary": "An ordinary office worker discovers that he is really Cobra, a famous space pirate who erased his memory and changed his face to hide from the Pirate Guild. With his memories back, he picks up his Psycho-Gun again and sets out across the galaxy with his android partner Lady, taking on the Guild and helping a trio of bounty-hunting sisters.",
+"checked": "2026-12-16",
+"checked_eps": 14
+},
+"galaxyhighschool-dub": {
+"name": "Galaxy High School (English Dub)",
+"origin": "JP",
+"completed": true,
+"note": "US/Japan co-production created by Chris Columbus, produced and animated by TMS, aired on CBS 1986; 13 eps, all uploaded; no MAL score seen; no rating found",
+"summary": "Two Earth teenagers, star athlete Doyle Cleverlobe and shy, studious Aimee Brighttower, are chosen as the first humans to attend Galaxy High, a school for aliens on a distant asteroid. Their roles reverse quickly: Aimee makes friends while Doyle, used to being popular, struggles to fit in among strange classmates and a resident bully.",
+"checked": "2026-12-16",
+"checked_eps": 13
+},
+"legendaryheroisdead": {
+"name": "The Legendary Hero Is Dead!",
+"origin": "JP",
+"rating": 6.61,
+"rating_src": "MAL",
+"completed": true,
+"note": "MAL 6.61 from 65,716 users (myanimepulse MAL mirror); MAL 51706 Yuusha ga Shinda!; 12 eps (2023, LIDENFILMS); all uploaded",
+"summary": "Touka Scott, a lazy village farmer, accidentally kills the hero destined to defeat the Demon Lord when the hero falls into a pit Touka dug. With the help of a necromancer, Touka takes over the hero's body and must pose as the savior of the world, hiding the truth while being pulled into a battle he never wanted.",
+"checked": "2026-12-16",
+"checked_eps": 12
+},
+"asteroidinlove": {
+"name": "Asteroid in Love",
+"origin": "JP",
+"rating": 6.89,
+"rating_src": "MAL",
+"completed": true,
+"note": "MAL 6.89 from 37,268 users (myanimepulse MAL mirror); MAL 39388 Koisuru Asteroid; 12 eps (2020, Doga Kobo); all uploaded on Muse Asia and Muse India; no other key of this show found",
+"summary": "As a child, Mira met a boy at a campsite and promised to one day discover an asteroid with him. In high school she joins the Earth Sciences club, a merger of astronomy and geology, and finds that the boy was actually a girl named Ao. The two work with their clubmates toward their shared dream.",
+"checked": "2026-12-16",
+"checked_eps": 12
+},
+"junjiito": {
+"name": "Junji Ito Collection",
+"origin": "JP",
+"hide": true,
+"rating": 6.6,
+"rating_src": "Anime-Planet x2",
+"completed": true,
+"note": "duplicate of halloweenspecial (also Junji Ito Collection, 12 eps); facts copied from that key: Anime-Planet 3.31 of 5 from 3828 votes",
+"checked": "2026-12-16",
+"checked_eps": 12
+},
+"animeindustryinterviews": {
+"hide": true,
+"name": "Anime Industry Interviews",
+"note": "non-series: talk/interview programme (Nozomi Entertainment), not an anime series",
+"checked": "2026-12-16",
+"checked_eps": 17
+},
+"animeandgamersguidetojapan": {
+"hide": true,
+"name": "Anime and Gamer's Guide to Japan",
+"note": "non-series: travel/documentary programme (Nozomi Entertainment), not an anime series",
+"checked": "2026-12-16",
+"checked_eps": 35
+},
+"latestepisodeiscomingsoon": {
+"name": "Zom 100: Bucket List of the Dead",
+"origin": "JP",
+"merge_into": "zom100bucketlistofthedead",
+"season_as": 1,
+"completed": false,
+"note": "Muse India EP1-9 compilation titled 'The Latest Episode is coming soon'; Zom 100 S1 (12 eps), already complete in zom100bucketlistofthedead; duplicate, merge (or hide)",
+"checked": "2026-12-16",
+"checked_eps": 9
+},
+"magicusersclubseason1ova": {
+"name": "Magic User's Club",
+"origin": "JP",
+"hide": true,
+"midstory_checked": "2026-12-16",
+"note": "starts mid-story: OVA eps 1-2 not uploaded (only EP3-6 of the 6-ep 1996 OVA); a separate magicusersclubseason2tv key (49m) holds part of the 1999 TV series; no rating looked up",
+"checked": "2026-12-16",
+"checked_eps": 4
+},
+"mushokutenseijoblessreincarnationseason3part1": {
+"name": "Mushoku Tensei: Jobless Reincarnation",
+"origin": "JP",
+"merge_into": "mushokutenseijoblessreincarnation",
+"season_as": 3,
+"midstory_checked": "2026-12-16",
+"note": "S3 part 1 complete-series upload (14 eps, Muse Asia); earlier seasons in mushokutenseijoblessreincarnation, which already lists S3, so this may be a duplicate copy",
+"checked": "2026-12-16",
+"checked_eps": 14
+},
+"rezerostartinglifeinanotherworldseason4part": {
+"name": "Re:ZERO -Starting Life in Another World-",
+"origin": "JP",
+"merge_into": "rezerostartinglifeinanotherworld",
+"season_as": 4,
+"midstory_checked": "2026-12-16",
+"note": "S4 part 2 complete-series upload (8 eps, EP78-85, Muse Asia); S1-S4 in rezerostartinglifeinanotherworld (only 16 S4 eps there, this may fill the end of S4)",
+"checked": "2026-12-16",
+"checked_eps": 8
+},
+"parttwo": {
+"name": "Link Click Season 3",
+"origin": "CN",
+"hide": true,
+"midstory_checked": "2026-12-16",
+"note": "Shiguang Dailiren Di San Ji (时光代理人 第三季), Link Click S3 uploads; starts mid-story: S1 and S2 not playable in India (all S1/S2 uploads and compilations region-blocked); belongs with linkclick, which is itself hidden for the same reason",
+"checked": "2026-12-16",
+"checked_eps": 12
+},
+"live:Low-Rank Mage Unlocks 1-of-3 Talent": {
+"name": "Low-Rank Mage Unlocks a 1-in-3 Talent",
+"summary": "A low-ranked mage unlocks a rare talent that only one in three can obtain, letting him summon strong allies to fight beside him. With these summoned companions he ventures into dangerous ruins, using the new talent to survive the threats inside and to climb past the low rank others gave him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Everyone Mocked His Useless Dragon Tamer Class": {
+"name": "All His Stats Are 1, Yet His Hidden God Class Can One-Shot Any Boss",
+"summary": "A young man is mocked because every one of his stats sits at 1, leaving him looking like the weakest fighter around. He hides a secret god-tier class, however, and its power lets him defeat any boss with a single blow. The story follows him proving the doubters wrong as he takes on stronger enemies.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai; conf auto and the key looks wrong: the key says useless dragon tamer class but the upload title is about a hero with all stats at 1 and a hidden god class, so name follows the upload",
+"checked": "2026-12-16"
+},
+"live:Gains Powerful Undead Force! Builds an Undead Legion": {
+"name": "Undead Legion",
+"summary": "The lead gains command of a powerful undead force and starts building it into a full undead legion. With this growing army at his back he takes on the Heavenly Trials, aiming to rise through them and make his name a legend. Raising and strengthening his undead troops is the core of his path.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Everyone Mocked Him as Trash": {
+"name": "Everyone Mocked Him as Trash, Until One Slash Made Him a Sword Saint",
+"summary": "A young man is dismissed as trash by everyone around him. That changes when a single sword strike reveals what he can really do, and he begins his rise toward becoming a sword saint. The story follows him answering the mockery with his blade as he grows stronger.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Everyone Mocked His SSS Flower Talent": {
+"name": "Everyone Mocked His SSS Flower Talent",
+"summary": "A young man awakens a talent tied to flowers and is mocked for it, even though it carries an SSS rating. He turns the supposedly useless ability into a weapon, eventually becoming strong enough to bring down gods with a single arrow. The story follows his climb from ridicule to overwhelming strength.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:Everyone Mocked His SSS Flower God",
+"checked": "2026-12-16"
+},
+"live:They Mocked My 1-Point Power": {
+"name": "They Mocked My 1-Point Power",
+"summary": "The lead is ridiculed because his power is rated at a single point, seemingly the lowest possible. He discovers that his true strength lies in his mind, and as it develops it grows beyond even the power of gods. The story follows him turning a laughable score into a mental power no one expected.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:He Awakened the Weakest Talent but Rewrote It Into a 100 Million Times Attack Boost!": {
+"name": "He Rewrote the Weakest Talent Into a 100 Million Times Attack Boost",
+"summary": "A young man awakens what everyone considers the weakest talent. Instead of accepting it, he finds a way to rewrite the ability so that it multiplies his attack a hundred million times. The story follows him using this rewritten talent to overpower opponents who looked down on him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:Talent to Rewrite All Equipment Stats!": {
+"name": "Talent to Rewrite All Equipment Stats",
+"summary": "The lead awakens a talent that lets him rewrite the stats of any equipment he holds. He uses it to forge peerless god-tier gear for himself, then turns that gear against every enemy who stands in his way. Crafting and reshaping equipment is the heart of his rise to power.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:My Parents Sacrificed Me as a Weak Snake!": {
+"name": "My Parents Sacrificed Me as a Weak Snake",
+"summary": "The narrator is a weak snake whose own parents sacrifice him, abandoning him to his fate. Surviving that betrayal, he keeps growing and evolving, step by step, until he becomes a dragon. The story follows his transformation from a discarded snake into something far more powerful.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:They Mocked Me as an F-Rank Snake / live:I Was Mocked as the Weakest F-Rank Snake",
+"checked": "2026-12-16"
+},
+"live:All Stats at 1": {
+"name": "All Stats at 1, but His SSS Poison Stacks Infinitely",
+"summary": "A young man has every stat stuck at 1 and is seen as hopeless. His one strength is an SSS-rank poison ability whose effect can stack without limit, letting the damage keep building on any target. The story follows him using this endless poison to defeat enemies far stronger on paper.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:They Mocked His D-Rank Archer Class (D-Rank Archer with Infinite Poison)",
+"checked": "2026-12-16"
+},
+"live:They Laughed at His Weakest Beast": {
+"name": "They Laughed at His Weakest Beast",
+"summary": "A young beast tamer is laughed at for bonding with what looks like the weakest creature. As he raises it, the beast keeps evolving, and its new forms grow so strong that the people who mocked it become afraid. The story follows the bond between tamer and beast as both rise.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Dragon Editor!": {
+"name": "Dragon Editor",
+"summary": "The lead gains the power to modify baby dragons, editing their traits as he raises them. He can also fuse the dragons together, creating divine beasts far stronger than any single dragon. The story follows him building up his dragons through editing and fusion.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:They STOLE My Powers On Our Wedding Night": {
+"name": "They Stole My Powers on Our Wedding Night",
+"summary": "On his wedding night, the narrator has his powers stolen from him in a betrayal. Left to rebuild himself, he grows strong again and sets out for revenge, burning down the cultivation sects responsible. The story follows his return from loss to vengeance.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Unlock Monster Bloodline!": {
+"name": "Unlock Monster Bloodline",
+"summary": "Transported to another world, the lead unlocks a monster bloodline that lets him take on the power of giant beasts. He gathers more of their strength as he goes, building toward dominating the isekai world. The story follows him collecting beast power one bloodline at a time.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Awakens God-Tier Power": {
+"name": "Awakens God-Tier Power to Steal Beast Talents",
+"summary": "In an apocalyptic world, the lead awakens a god-tier power that lets him steal the talents of beasts. Taking each ability for himself, he grows stronger with every creature he faces. His goal is to dominate the apocalypse using the talents he collects.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:They Mocked His Broken Sword": {
+"name": "They Mocked His Broken Sword",
+"summary": "A young swordsman is mocked for carrying a broken sword that everyone assumes is worthless. What they do not know is that the blade is stronger than even SSS rank. The story follows him revealing its true power and answering those who laughed at him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:Legs Gone! Accidentally Awakens a Living Broken Sword",
+"checked": "2026-12-16"
+},
+"live:My Girlfriend Dumped Me Over an F-Rank Robo-Cat!": {
+"name": "My Girlfriend Dumped Me Over an F-Rank Robo-Cat",
+"summary": "The narrator is dumped by his girlfriend because his robot cat companion is rated only F rank. Things turn when his growth becomes tied to control over time, making him far stronger than anyone expected. The story follows him and his robo-cat rising after the breakup.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Everyone Rejected the Weakest Skeleton": {
+"name": "Everyone Rejected the Weakest Skeleton",
+"summary": "Everyone turns down a skeleton that is considered the weakest summon available. The lead takes it anyway and raises it step by step until it reaches S rank. The story follows the pair growing stronger together and proving the skeleton's worth.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:Contracted the Weakest Skeleton Pet",
+"checked": "2026-12-16"
+},
+"live:A 10-Time Archery Champion Returns as the Ultimate Hunter!": {
+"name": "A 10-Time Archery Champion Returns as the Ultimate Hunter",
+"summary": "A ten-time archery champion returns and puts his skill to use in a new role as a hunter. Relying on the precision that won him his titles, he aims to become the ultimate hunter. The story follows how his archery experience carries him against the threats he faces.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:I Can Craft Anything in the Apocalypse": {
+"name": "They Mocked His Farmer Class, but His Peashooters Became God-Tier",
+"summary": "A young man is mocked for awakening a farmer class that seems useless in battle. He grows peashooter plants as weapons, and they become god-tier fighters. The story follows him turning farming into real combat strength.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai; conf auto and the key looks wrong: the key says crafting anything in the apocalypse but the upload title is about a farmer class with god-tier peashooters, so name follows the upload; possible duplicate of live:They Mocked His D-Rank Peashooter; also batch key live:Everyone Mocked My F-Rank Farmer Class!",
+"checked": "2026-12-16"
+},
+"live:Immortal Witch Betrayed Me Abandon S-Rank Beast": {
+"name": "Betrayed by the Immortal Witch: Blazing Angel's Revenge",
+"summary": "After the Immortal Witch betrays him, the lead abandons his S-rank beast and starts over. He takes up livestreaming and builds strength around a blazing angel, setting out for revenge. The story follows his comeback after the betrayal.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:He Turned Zombie Gold Cores Into an Army English Dub": {
+"name": "He Turned Zombie Gold Cores Into an Army",
+"summary": "In a zombie-filled world, the lead discovers he can use the gold cores dropped by zombies to create an army. He builds up these forces core by core, growing a fighting force of his own. The story follows him surviving and rising through the apocalypse with this army.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:Everyone Thinks He Awakened a Useless Skill": {
+"name": "Everyone Thinks He Awakened a Useless Skill",
+"summary": "Everyone believes the lead awakened a useless skill. In truth he holds Sequence 001, a power far beyond what anyone around him realizes. The story follows him keeping the doubters wrong-footed as the real strength of his ability comes out.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:They Thought He Was Just a Weak Student": {
+"name": "They Thought He Was Just a Weak Student",
+"summary": "A student is written off as weak by those around him. Then every skill he uses turns out to be a forbidden spell, power that should be beyond someone like him. The story follows him at school as his abilities upend what everyone assumed about him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:SSS Hidden Class (The Forbidden Spell Prodigy)",
+"checked": "2026-12-16"
+},
+"live:Everyone Must Choose or Die": {
+"name": "Everyone Must Choose or Die",
+"summary": "Everyone is forced into a deadly situation where they must make choices or die. The lead has one edge over the rest: he can see every trap set for them. The story follows him using that sight to survive each round of choices.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Wildlands Transmigrate! Ancient Giant Bloodline": {
+"name": "Ancient Giant Bloodline: Grow 1cm Daily in the Primitive World",
+"summary": "Transmigrated into a primitive wildlands world, the lead gains an ancient giant bloodline. It makes him grow a centimeter every day, so his size and strength keep rising over time. His aim is to use that steady growth to rule the primitive world.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:My Phoenix Betrayed Me for Money!": {
+"name": "My Phoenix Betrayed Me for Money",
+"summary": "The narrator's phoenix companion betrays him for money. Left behind, he has only a dragon egg, and it hatches into a creature of god-level power. The story follows him and his new dragon after the betrayal.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:Highway Survival!": {
+"name": "Highway Survival",
+"summary": "The lead is thrown into a survival scenario on a highway where others race in supercars. He takes them on with a flying sword skateboard and crushes the competition. The story follows his run through this highway survival challenge.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Got an infinite pay-to-upgrade system!": {
+"name": "Infinite Pay-to-Upgrade System",
+"summary": "The lead gains a system that lets him pay to upgrade without limit. He uses it to hunt demons, spending to grow stronger after each step. His goal is to build himself an invincible path through the demon threat.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:SSS Infinite Load!": {
+"name": "SSS Infinite Load",
+"summary": "The lead awakens an SSS-rank talent that unlocks new gear slots every day. By stacking ever more equipment, his power keeps climbing. He uses it to crush the top geniuses who once stood above him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:F-Rank Archer Accidentally Gets 10x Gear Slots!",
+"checked": "2026-12-16"
+},
+"live:10x Fortune Return Awakened!": {
+"name": "10x Fortune Return Awakened",
+"summary": "The lead awakens a power that returns fortune to him tenfold. By grabbing luck and multiplying it, he becomes invincible. The story follows him using this power to humiliate everyone who doubted him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Reborn Ahead of Time!": {
+"name": "Reborn Ahead of Time",
+"summary": "The lead is reborn earlier than his original life and uses that head start to make an early gacha pull. The pull grants him a divine talent. With this advantage he sets out to rewrite the fate he lived through before.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:Mocked for Using an Eggplant": {
+"name": "Mocked for Using an Eggplant, He Summoned an SSS-Rank Demon Queen",
+"summary": "A young man is mocked for fighting with an eggplant of all things. The ridicule stops when he summons an SSS-rank demon queen to his side. The story follows him and his new summon facing those who laughed at him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Bullied for Being a Criminal's Son": {
+"name": "Bullied for Being a Criminal's Son",
+"summary": "A young man is bullied because his father is a criminal. He then unlocks the legendary Shadow Monarch class, a power that changes his standing. The story follows him rising with this class against those who looked down on him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:Mana Source Awakens!": {
+"name": "Mana Source Awakens",
+"summary": "The lead awakens a mana source that permanently increases his spell damage every time he kills a monster. Each kill stacks more power onto his spells. His aim is to keep growing this way so he can save the world.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:Every Spell Permanently Boosts His Damage",
+"checked": "2026-12-16"
+},
+"live:Summoner System Awakened! | Lead an Eerie Army to Build a Dawn Haven": {
+"name": "Summoner System Awakened: Lead an Eerie Army to Build a Dawn Haven",
+"summary": "The lead awakens a summoner system that lets him command an eerie army. With these forces he builds Dawn Haven, a refuge meant to shelter people. His goal is to protect humanity against the threats around them.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:Summoner System Awakened! (same title prefix, same channel likely)",
+"checked": "2026-12-16"
+},
+"live:Everyone Mocked My F-Rank Farmer Class!": {
+"name": "Everyone Mocked My F-Rank Farmer Class",
+"summary": "The narrator is mocked for awakening an F-rank farmer class. His power to grow plants turns out to be strong enough to crush zombies. The story follows him surviving and fighting with his farming ability.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:They Mocked His D-Rank Peashooter and batch key live:I Can Craft Anything in the Apocalypse (farmer class peashooters)",
+"checked": "2026-12-16"
+},
+"live:SSS-Rank City Defense Architect!": {
+"name": "SSS-Rank City Defense Architect",
+"summary": "The lead becomes an SSS-rank architect devoted to city defense. Using god-tier arrow towers, he develops his settlement from a simple hut into a floating divine city. The story follows how his building talent protects and expands his city.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Unlock Permanent Poison Source Talent!": {
+"name": "Unlock Permanent Poison Source Talent",
+"summary": "The lead unlocks a poison source talent whose poison sticks to targets permanently. With poison that never wears off, he takes on dungeons and slays their bosses. The story follows him clearing dungeons through stacking poison.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality; possible duplicate of live:Awakened Poison Source Talent!",
+"checked": "2026-12-16"
+},
+"live:I Grew From a Betrayed General to an Immortal God to End a Tyrant Empress!": {
+"name": "From Betrayed General to Immortal God",
+"summary": "The narrator is a general who is betrayed. He grows from that low point all the way to becoming an immortal god. His goal is to end the rule of a tyrant empress.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Awaken Supreme Fire God System!": {
+"name": "Awaken Supreme Fire God System",
+"summary": "The lead awakens the Supreme Fire God system, and his power rises rapidly. With his growing fire abilities, he sets out to defeat every fierce foe in his path. The story follows his climb through battles driven by this system.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Mocked for His Trash Class": {
+"name": "Mocked for His Trash Class, He Devours Poison for Infinite Damage",
+"summary": "A young man is mocked for awakening a class seen as trash. His ability lets him devour poison, and doing so gives him damage that keeps growing without limit. The story follows him using this to defeat those who dismissed him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:Bound God Pet Evolution System!": {
+"name": "Bound God Pet Evolution System",
+"summary": "The lead is bound to a god-tier pet evolution system that helps his companions grow. Facing prejudice from others, he answers it with strength alone. His goal is to reach the top through the pets he evolves.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Ghost Summon! Unlock Stealth, Self-Destruct & Guns": {
+"name": "Ghost Summon: Lead a Ghost Legion",
+"summary": "The lead gains the power to summon ghosts and unlocks abilities such as stealth, self-destruction and guns for them. He leads this ghost legion into battle. His aim is to sweep away every enemy he faces.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Top Thief Talent Awakened!": {
+"name": "Top Thief Talent Awakened",
+"summary": "The lead awakens a top-tier thief talent. With it he steals treasures and even luck from others, growing stronger each time. His goal is to rise and become the strongest.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:Awakened SSS-Grip Strength!": {
+"name": "Awakened SSS Grip Strength",
+"summary": "The lead awakens an SSS-rank grip strength ability. Behind it lies hidden black hole energy far greater than it seems. He sets out to use that power to save humanity on his own.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Awakened the God-Tier Light Child System!": {
+"name": "Awakened the God-Tier Light Child System",
+"summary": "The lead awakens the god-tier Light Child system, giving him holy light powers. With this light he takes on an apocalyptic crisis threatening the world. His goal is to end the apocalypse.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check ai",
+"checked": "2026-12-16"
+},
+"live:Otherworld train survival!": {
+"name": "Otherworld Train Survival",
+"summary": "The lead is caught in a survival scenario aboard a train in another world. He holds an infinite devour system that lets him absorb beasts and take their strength. The story follows him growing unbeatable as he devours his way forward.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Wield Infinite Keyword Talent!": {
+"name": "Wield Infinite Keyword Talent",
+"summary": "The lead wields a talent based on keywords that can be stacked without limit. By spamming these stacks he builds overwhelming power. He uses it to obliterate every opponent he meets.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:Picks the Hated Humanoid Trash Card": {
+"name": "Picks the Hated Humanoid Trash Card",
+"summary": "The lead picks a humanoid card that everyone hates and considers trash. The card holds the power of an ancient god. With it he begins his path to becoming invincible.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:I Grew From an Ordinary Guy to a National Legend With Crazy System Tech!": {
+"name": "From Ordinary Guy to National Legend With System Tech",
+"summary": "The narrator starts out as an ordinary guy. Using wild technology from a system, he grows step by step into a national legend. The story follows his rise through what this system lets him build.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:School mocks talentless boy!": {
+"name": "School Mocks Talentless Boy: Ghost Mask System",
+"summary": "A boy is mocked at school for having no talent. He gains a ghost mask system that lets him summon a shadow army. He uses it to crush the enemies who looked down on him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check quality",
+"checked": "2026-12-16"
+},
+"live:I Unlocked an INFINITE Loot Semi-Truck and CRUSHED the Apocalypse!": {
+"checked": "2026-12-16",
+"name": "Infinite Loot Semi-Truck",
+"summary": "In a post-apocalyptic world, the lead unlocks a semi-truck that produces endless loot. He uses its supplies and upgrades to survive the collapse of society and grow stronger on the road. His goal is to outlast the apocalypse and rise above the rivals and dangers around him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Contracted the Weakest Skeleton Pet": {
+"checked": "2026-12-16",
+"summary": "In a world where people form contracts with pets, the lead ends up bound to a skeleton regarded as the weakest pet of all. Mocked for his choice, he raises it and the skeleton keeps evolving. Together they set out to overcome the rivals who looked down on them.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; possible duplicate of live:Everyone Rejected the Weakest Skeleton (AlphaAnime, 2h13m, raised to S-Rank); unconfirmed; ai_check: quality"
+},
+"live:Awakened worst F-rank One chicken unlocked my primal Sun God Bird": {
+"checked": "2026-12-16",
+"name": "F-Rank Chicken, Primal Sun God Bird",
+"summary": "In a world where people awaken beast partners, the lead receives an F-rank chicken judged the worst possible result. The chicken turns out to hold the bloodline of a primal Sun God Bird. With it he sets out to prove himself against seasoned professionals and everyone who doubted him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:My Dragon Clan Abandoned Me as Trash!": {
+"checked": "2026-12-16",
+"name": "My Dragon Clan Abandoned Me",
+"summary": "The lead is cast out by his dragon clan, who dismiss him as worthless. Alone, he discovers a growth power that lets him absorb strength, even taking in the power of a queen. He sets out to grow stronger and answer the clan that abandoned him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Infinite Harvest Talent!": {
+"checked": "2026-12-16",
+"name": "Infinite Harvest Talent",
+"summary": "In a world of dungeons and awakened talents, the lead gains an Infinite Harvest talent that lets him draw power from everything he defeats or gathers. Starting from the bottom, he keeps accumulating strength. His goal is to clear every dungeon and rise to the top.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Three Revival Chances!": {
+"checked": "2026-12-16",
+"name": "Three Revival Chances",
+"summary": "The lead is granted three chances to revive after death and chooses the path of a beast tamer. He builds up a team of tamed creatures while using his extra lives to take risks others cannot. His aim is to become the Beast King who stands above every other tamer.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:G-Rank Dark Blue-Ringed Octopus!": {
+"checked": "2026-12-16",
+"name": "G-Rank Blue-Ringed Octopus",
+"summary": "In a world where people awaken beast partners, the lead receives a lowly G-rank dark blue-ringed octopus. He discovers that the fear other beasts feel toward it becomes a source of growing power. Using this, he sets out to defeat every opponent who underestimated him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:They Called Me a Beggar at Dad's Funeral!": {
+"checked": "2026-12-16",
+"name": "Beggar at Dad's Funeral",
+"summary": "At his father's funeral, the lead is humiliated and called a beggar by relatives and guests. He then takes over as a company CEO and begins building wealth and influence. His goal is to rise in the business world and turn the tables on those who scorned him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Magic Blade Qianren! One Man, One Blade": {
+"checked": "2026-12-16",
+"name": "Magic Blade Qianren",
+"summary": "Qianren wields a magic blade and stands alone against endless waves of beasts. Relying on a single weapon and his own skill, he takes on the role of protector for the people around him. His goal is to hold back the beast hordes and defend everything he cares about.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Reincarnated As A Mantis!": {
+"checked": "2026-12-16",
+"name": "Reincarnated as a Mantis",
+"summary": "The lead is reincarnated as a mantis in a world full of monsters. He awakens an infinite devouring skill that lets him grow by consuming other creatures. Starting as a small insect, he aims to evolve step by step until he becomes the overlord of all bugs.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Exposed as a Spy and Forced Into a Fake Wedding!": {
+"checked": "2026-12-16",
+"name": "Exposed as a Spy, Forced Into a Fake Wedding",
+"summary": "The lead is a spy whose cover is exposed, and the punishment is a forced marriage staged inside a cultivation sect. Trapped in this fake wedding, the lead keeps growing in strength while dealing with suspicion from all sides. When the sect itself falls into danger, that growing power becomes what saves it.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:They Stole His Sister’s Talent": {
+"checked": "2026-12-16",
+"summary": "The lead's sister has her talent stolen by others. He then gains a system that multiplies his gains by ten every day, letting his strength climb quickly. He sets out to grow powerful enough to face those responsible and make things right for his sister.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: ai"
+},
+"live:They Took My Love Away!": {
+"checked": "2026-12-16",
+"name": "They Took My Love Away",
+"summary": "The lead is a man with a devout Buddha heart until the person he loves is taken away from him. His grief shatters that calm faith, and he turns toward demonic power instead. He sets out on a path of growing strength in pursuit of his lost love and the people who took her.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; likely the same story as live:Forbidden Buddha: Resurrect My Love (Legend-Anime, 99m); this NeonLore copy is longer (2h02m); ai_check: quality"
+},
+"live:Left-Right Combo Creates God Power!": {
+"checked": "2026-12-16",
+"name": "Left-Right Combo God Power",
+"summary": "The lead discovers that combining left and right strikes produces godlike power. He gathers and leads an army of muscular war gods built around this fighting style. His goal is to take on the gods themselves and prevail over all of them.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Blood Frenzy Awakened!": {
+"checked": "2026-12-16",
+"name": "Blood Frenzy Awakened",
+"summary": "In a world of monsters and leveling, the lead awakens a Blood Frenzy ability. Each monster he slays grants him a permanent increase to his maximum HP, and the bonuses stack without limit. He sets out to keep hunting and grow into the toughest fighter of all.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Awakened Ultimate Zombie Summoner!": {
+"checked": "2026-12-16",
+"name": "Ultimate Zombie Summoner",
+"summary": "The lead awakens a talent as a zombie summoner. He can fuse his zombies into stronger forms and build a poison mist army around them. Using this growing undead force, he sets out to defeat the enemies standing in his way.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Holy Eye Ability!": {
+"checked": "2026-12-16",
+"name": "Holy Eye Ability",
+"summary": "In a game-like world of gear and guilds, the lead gains a Holy Eye ability that shows him exact upgrade success rates. He uses it to craft perfect equipment and outmaneuver larger guilds, even taking boss kills from them. His goal is to rise to the top on his own terms.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Berserk Rage System Awakens!": {
+"checked": "2026-12-16",
+"name": "Berserk Rage System",
+"summary": "The lead awakens a Berserk Rage system that makes him stronger the angrier he becomes. When invaders arrive and threaten his world, he channels his fury directly into combat instead of holding it back. His goal is to drive off every invader, protect his home and keep raising his power through anger.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:F-Rank Hidden Space Isekai!": {
+"checked": "2026-12-16",
+"name": "F-Rank Hidden Space Isekai",
+"summary": "Transported to another world with an F-rank talent, the lead discovers a hidden space and a system that rewards him with surprises. He uses it to earn money and power step by step. His long-term aim is to climb from a weak start all the way to godhood.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Time Frozen 500 Years! Tamed Mutant Giants, Electric Swatter Slays Dungeons": {
+"checked": "2026-12-16",
+"name": "Time Frozen 500 Years",
+"summary": "The lead lives through a world where time stops for five hundred years. In this changed world he tames mutant giants and fights his way through dungeons with an unlikely weapon, an electric fly swatter. His goal is to keep growing stronger until he reaches the level of a god.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Betrayed by an S-Rank Beauty": {
+"checked": "2026-12-16",
+"summary": "The lead is betrayed by an S-rank beauty he trusted. He then awakens a talent that lets him stack poison on enemies without limit. With this power he sets out to grow stronger and rise far above those who wronged him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; possible duplicate of live:All Stats at 1 (AlphaAnime, SSS poison stacks, 2h16m); unconfirmed; ai_check: ai"
+},
+"live:Pay-to-Win": {
+"checked": "2026-12-16",
+"summary": "In an online game where rivals have spent years grinding, the lead takes the pay-to-win route as a big-spending whale. His spending drives rapid growth in power and gear. His goal is to overtake every veteran player and reach the top of the game.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Transmigrate Beast Tamer!": {
+"checked": "2026-12-16",
+"name": "Transmigrate Beast Tamer",
+"summary": "The lead transmigrates into a world of beast taming and forms a contract with a World Tree. He sets out to build a home for humanity on the back of a giant Black Tortoise. His goal is to create a safe haven and grow into a powerful tamer.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Reborn Before the Apocalypse!": {
+"checked": "2026-12-16",
+"name": "Reborn Before the Apocalypse: Devouring Art",
+"summary": "The lead is reborn just before the apocalypse begins, keeping the memories of his past life. He masters a god-tier devouring art that lets him grow by absorbing power from what he defeats. Using his foresight and new strength, he aims to shield ordinary people from the coming crisis.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; not the same show as live:Reborn Before the Apocalypse (AlphaAnime, SSS God-Slaying Talent); name disambiguated; ai_check: quality"
+},
+"live:Abandons Top Elemental Talent! Awakens Sword God Ability": {
+"checked": "2026-12-16",
+"name": "Sword God Ability",
+"summary": "The lead gives up a top elemental talent and instead awakens a Sword God ability. In a magic-based world, he chooses the path of the sword over spells. His goal is to prove that a single sword can shake the whole magic world.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:I Bet My Life in a Zodiac Death Game!": {
+"checked": "2026-12-16",
+"name": "Zodiac Death Game",
+"summary": "The lead is pulled into a deadly game built around the Chinese zodiac, where losing means death. He bets his own life to keep playing. By growing stronger and outthinking each trap, he aims to survive the game to its end.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:My Best Friend Became My Rival!": {
+"checked": "2026-12-16",
+"name": "My Best Friend Became My Rival",
+"summary": "The lead's closest friend turns into his rival, and the bond between them gives way to open conflict. As their rivalry deepens, the lead keeps pushing himself and his power steadily grows. His path eventually leads him to challenge the rules of heaven itself, beyond any ordinary contest with his former friend.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Awaken Plague Godhood! Infinite Bio-Army": {
+"checked": "2026-12-16",
+"name": "Awaken Plague Godhood",
+"summary": "The lead awakens a plague godhood, a power that lets him create an endless biological army of creatures. He uses this growing host to spread his influence across a world ruled by powerful lords. His goal is to overthrow every lord who stands against him and take their place.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Magic Isekai! Death Contract Signed": {
+"checked": "2026-12-16",
+"name": "Magic Isekai: Death Contract",
+"summary": "The lead is transported to a magic world and signs a contract with Death. The deal gives him reaper-based stat boosts that grow as he fights. He sets out to battle his way through the other world using this power.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:They Thought He Was Weak": {
+"checked": "2026-12-16",
+"summary": "The lead is dismissed as weak by those around him, including the talented geniuses of his generation. He then summons an army of a million undead and his strength grows rapidly from there. His goal is to prove himself against every so-called genius who looked down on him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: ai"
+},
+"live:Awakens 10x Crit!": {
+"checked": "2026-12-16",
+"name": "Awakens 10x Crit",
+"summary": "The lead awakens a talent that multiplies his critical hits by ten, and both his cultivation speed and talent are boosted tenfold as well. With these advantages he grows far faster than anyone else. He sets out to take revenge on all his enemies.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:My Enemy Was the SSS-Calamity!": {
+"checked": "2026-12-16",
+"name": "My Enemy Was the SSS Calamity",
+"summary": "The lead discovers that his enemy is an SSS-rank calamity, a being of terrible power feared by everyone. Instead of being destroyed, he keeps growing stronger with each encounter. As the balance between them shifts, the calamity he once opposed eventually becomes his wife.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Hoarding Talent Awakened!": {
+"checked": "2026-12-16",
+"name": "Hoarding Talent Awakened",
+"summary": "The lead awakens a hoarding talent that gives him a storage space with infinite supplies. Equipped with it, he sets off on an endless journey aboard a mysterious train that carries its passengers through unknown territory. Along the way he aims to survive and uncover the truth behind the train.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Mocked F-Rank Goblin!": {
+"checked": "2026-12-16",
+"name": "Mocked F-Rank Goblin",
+"summary": "The lead is mocked by others for contracting an F-rank goblin, one of the weakest monsters. He gains an infinite evolution system that lets the goblin keep growing without limit, and together they start clearing dungeons. His goal is to become the strongest despite his humble start.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; only the S2 upload (jxUXHc-bN2Y, 105m) is attached; the YuErYY S1 upload xlYEISirVsA (79m, same title without S2) exists but is not in this key, so it is not mid-story once S1 is attached; ai_check: quality"
+},
+"live:They Mocked a Country Girl!": {
+"checked": "2026-12-16",
+"name": "They Mocked a Country Girl",
+"summary": "A girl from the countryside arrives in the city and is looked down on by those around her. She has a hidden master and secret power behind her. As her strength grows, she sets out to prove herself and rise to rule the city.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Myth Undead Talent!": {
+"checked": "2026-12-16",
+"hide": true,
+"note": "dub pass 2026-12-16: hidden, hidden: duplicate of live:They Thought He Was Weak (same story: lead summons a million undead and beats every genius; Legend-Anime 1h48m kept, this YuErYY copy 1h43m); ai_check: ai"
+},
+"live:F-Rank Necromancer Awakens!": {
+"checked": "2026-12-16",
+"name": "F-Rank Necromancer Awakens",
+"summary": "The lead awakens as an F-rank necromancer, a class others consider weak. He discovers he can change his class without limit and uses this to spawn an ever-larger undead army. With these forces he sets out to overcome every trial he faces and rise above the other awakened.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:I Fed a Stray Baby Meat and Bound a God Summon That Saved Me!": {
+"checked": "2026-12-16",
+"name": "I Fed a Stray Baby and Bound a God Summon",
+"summary": "The lead comes across a stray baby and, out of kindness, feeds the child some meat. The child turns out to be a god-level summon who binds itself to the lead as a contracted partner. When danger comes, the summon saves the lead's life, and the two begin a journey together.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: ai"
+},
+"live:Everyone MOCKED Me": {
+"checked": "2026-12-16",
+"name": "Everyone Mocked Me: My Cute Pets",
+"summary": "Everyone around the lead mocks him for keeping a group of cute pets instead of proper battle partners. In truth, the pets are powerful beings with great standing in the cultivation world. As their real nature is gradually revealed, the people who laughed at him learn that his pets rule that world.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: ai"
+},
+"live:They Mocked My F-Rank Talent": {
+"checked": "2026-12-16",
+"summary": "The lead is mocked by those around him for awakening an F-rank talent, the lowest grade. He soon learns that every time he dies, he comes back stronger than before. He uses this ability to keep growing in power and overcome everyone who doubted him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; possible duplicate of live:He Was Mocked for an F-Rank (same channel AlphaAnime, 'Every Death Unlocked an SSS Skill', 2h29m, longer); not hidden, unconfirmed; ai_check: quality"
+},
+"live:Lightning Struck My Livestream Into a Magic World!": {
+"checked": "2026-12-16",
+"name": "Lightning Struck My Livestream Into a Magic World",
+"summary_status": "unavailable",
+"note": "dub pass 2026-12-16: reviewed, kept; summary unavailable; conf auto match looks wrong: the only upload attached is the NeonLore one-shot 'I Became Emperor of a Zombie Court!' (LkK40d9yXMw, 95m), while the key's own title is a separate NeonLore upload (32g7ONd1J4s, 95m); summary held until the match is fixed; ai_check: quality"
+},
+"live:Everyone Mocked His Talent | Until He Summoned an Extinct Beast!": {
+"checked": "2026-12-16",
+"name": "Everyone Mocked His Talent: Extinct Beast",
+"summary": "Everyone mocks the lead because his awakened talent seems worthless compared with theirs. Then he summons an extinct beast, a creature thought to be long gone, revealing how much his ability is truly worth. With this partner he sets out on a beast taming path to prove his doubters wrong.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; different from live:Everyone Mocked His Talent (Legend-Anime, Divine Beast Evolution System) by title; name disambiguated; ai_check: none"
+},
+"live:Traitors Humiliated My Clan!": {
+"checked": "2026-12-16",
+"name": "Traitors Humiliated My Clan",
+"summary": "Traitors bring humiliation on the lead's clan, leaving its members disgraced. Determined to restore its honor, the lead throws himself into martial training and his power grows step by step. His goal is to defeat every enemy who wronged his clan and see the traitors answer for what they did.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:They Betrayed & Killed Me!": {
+"checked": "2026-12-16",
+"name": "They Betrayed and Killed Me",
+"summary": "The lead is betrayed and killed by people he trusted. His master, an ice queen who has been reborn, returns and vows to protect him. With her at his side, the lead gets another chance to face those who betrayed him and grow stronger under her guidance.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:My Greedy Family Kicked Me Out!": {
+"checked": "2026-12-16",
+"name": "My Greedy Family Kicked Me Out",
+"summary": "The lead is thrown out of the household by greedy family members who want everything for themselves. Left on his own, he awakens a power tied to the ocean and keeps growing stronger with it. He sets out to make his own way and bring ruin to the family that cast him aside.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:I Went on a Casual Mortal Trip": {
+"checked": "2026-12-16",
+"summary": "The lead is a being of immense power who decides to take a casual trip among ordinary mortals. He travels quietly and keeps his true strength hidden from those he meets. When his abilities come to light, they astonish even the most ancient ancestors across the universe.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:Dumped at the Altar | I Bonded With a FOX GOD & Built My Empir": {
+"checked": "2026-12-16",
+"name": "Dumped at the Altar: Fox God",
+"summary": "The lead is abandoned at the altar on what should have been a wedding day. Left humiliated, the lead forms a bond with a fox god who becomes a powerful partner. With the fox god's help, the lead sets out to build an empire and a new life beyond the failed marriage.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; not the same show as live:Dumped at the Altar (AlphaAnime, divine dragon contract); name disambiguated; ai_check: quality"
+},
+"live:They Broke Off Our Engagement": {
+"checked": "2026-12-16",
+"summary": "The lead's engagement is broken off, leaving him humiliated in front of others. In response he awakens the ability to summon an army of one hundred thousand shadow soldiers. With this force at his command, he sets out to prove his worth to those who rejected him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; possible relation to live:His Family Cast Him Out (100,000 Ghost Soldiers); premise differs, unconfirmed; ai_check: ai"
+},
+"live:I Saved the Proud Empress With Just 2 Spirit Stones!": {
+"checked": "2026-12-16",
+"name": "I Saved the Proud Empress",
+"summary": "The lead uses just two spirit stones to save a proud empress who has fallen into trouble. That act of help sets him on the path of cultivation. As his cultivation grows, he rises in power and standing until he comes to rule over everyone around him.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:I Built a Steel Fortress in Sub-Zero Doom!": {
+"checked": "2026-12-16",
+"name": "Steel Fortress in Sub-Zero Doom",
+"summary": "When a sub-zero apocalypse freezes the world, the lead builds a steel fortress to survive the cold. His power and resources keep growing, and the fortress grows with them. Over time he transforms a train into a ship, aiming to keep his people alive through the frozen doom.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"live:They Summoned S-Rank Beasts": {
+"checked": "2026-12-16",
+"summary": "In a world where everyone summons beasts, the people around the lead obtain powerful S-rank creatures. The lead instead binds an SSS-rank ant king, a summon even rarer than theirs, and the ant king accepts him as its master. Together they set out to surpass every summoner around them.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; possible duplicate of live:They Mocked His F-Rank Ant (AlphaAnime, 67m) or live:Betrayed by My Family & Exiled to the Wasteland (ant army); unconfirmed; ai_check: ai"
+},
+"live:Fate Bond System!": {
+"checked": "2026-12-16",
+"name": "Fate Bond System",
+"summary": "In the apocalypse, the lead gains a Fate Bond system tied to the companions he travels with. The stronger his allies become, the stronger he grows in return, so he invests in their growth. Together they cruise along the dangerous apocalypse roads, building strength as a group.",
+"note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
 }
 }
 }
