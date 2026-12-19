@@ -65,6 +65,12 @@
   "AnimeBox": {
    "url": "https://www.youtube.com/channel/UCCjDVYW8t7cEC-IQY55JFQg",
    "audio": "original+en-subs",
+   "origin": "CN",
+   "prefer_compilations": true
+  },
+  "AnimeFocusOn": {
+   "url": "https://www.youtube.com/channel/UC0K5gohgloEkcdsA5u6p8lw",
+   "audio": "original+en-subs",
    "origin": "CN"
   }
  },

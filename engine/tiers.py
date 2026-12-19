@@ -114,10 +114,13 @@ def fmt(s):
     return f"{h}h {m:02d}m" if h else f"{m}m"
 
 
+PREFER_COMP = set()  # channel names whose compilations beat their own single-episode uploads (config "prefer_compilations")
+
+
 def episode_slots(items):
     """{episode number: slot} for one season, each episode from its best free upload.
 
-    A single-episode upload wins, unless it is far shorter than an episode of a compilation covering it (then it is a
+    A single-episode upload wins (except from a channel with "prefer_compilations", whose combos come first), unless it is far shorter than an episode of a compilation covering it (then it is a
     clip or preview). Otherwise the episode comes from inside a compilation: at its chapter time when the description
     lists chapters, else at an even split of the compilation ("est"). The most specific compilation wins. A slot is
     {src: upload, d: seconds} plus at/to (seconds into src) for compilation slots."""
@@ -134,7 +137,8 @@ def episode_slots(items):
     for e in sorted(nums):
         around = sorted([r for r in ranges if r["a"] <= e <= r["b"]], key=lambda r: (r["b"] - r["a"], -per(r)))
         floor = 0.5 * per(around[0]) if around else 0
-        singles = [x for x in items if not x["full"] and x["a"] == x["b"] == e and x["d"] >= floor]
+        singles = [x for x in items if not x["full"] and x["a"] == x["b"] == e and x["d"] >= floor
+                   and not (around and x.get("ch") in PREFER_COMP)]  # that channel's combo plays this episode instead
         if singles:
             src = max(singles, key=lambda x: x["d"])
             slots[e] = dict(src=src, d=src["d"])
@@ -190,6 +194,8 @@ def official_series(genre, PAL, split_title, meta=None):
     for s in chans:
         cname = re.sub(r"\s*-\s*(get|chinese).*$", "", s.get("channel") or s["name"], flags=re.I).strip()
         corig = cands.get(s["name"], {}).get("origin", "CN")
+        if cands.get(s["name"], {}).get("prefer_compilations"):
+            PREFER_COMP.add(cname)
         for v in s.get("uploads", []):
             if v.get("gone") or v.get("noregion"):  # deleted, or not playable in the viewer's country
                 continue
