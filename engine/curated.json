@@ -2595,13 +2595,14 @@
 "rating": 8.0,
 "rating_src": "Anime-Planet x2",
 "completed": false,
-"note": "S2 only EP5-12 uploaded; Anime-Planet 4.0 of 5 from 1529 votes (S1 page, Dawang Raoming); S1 EP2-12 locked members-only, S2 free (EP1-12 collection); members-only; no free copy on tracked channels",
+"note": "members-only: S1 EP2-12 locked on Tencent (no free copy on tracked channels); S2 and S3 free via Anime Box. S2 only EP5-12 uploaded; Anime-Planet 4.0 of 5 from 1529 votes (S1 page, Dawang Raoming); S1 EP2-12 locked members-only, S2 free (EP1-12 collection); members-only; no free copy on tracked channels",
 "summary": "Lu Shu is a sharp-tongued orphan living in a world where spiritual energy has suddenly returned and people are awakening strange powers. He gains a mysterious system that rewards him whenever others feel negative emotions toward him, so he sets about annoying everyone he meets. While looking after his younger sister, he uses the rewards to grow stronger and is drawn into the world of cultivators.",
 "checked": "2026-12-16",
 "checked_eps": 13,
-"members_checked": "2026-10-06",
+"members_checked": "2026-12-20",
 "anim": 4,
-"anim_note": "2D, known high budget S1 with expressive comedic animation; grade covers S1, S2 similar"
+"anim_note": "2D, known high budget S1 with expressive comedic animation; grade covers S1, S2 similar",
+"members": true
 },
 "xuchangqing": {
 "name": "Legend of Lotus Sword Fairy",
@@ -3319,11 +3320,18 @@
 "rating": 7.8,
 "rating_src": "Anime-Planet x2",
 "completed": false,
-"note": "Anime-Planet 3.9 of 5 from 885 votes (S1 page, as Fights Break Sphere); only S1 compilation + S2 EP1-11 (EP12 missing); franchise ongoing",
+"note": "Season 1 holds EP1-239 in straight numbering (Anime Focus-on); season-labelled copies skipped to avoid double counting. Anime-Planet 3.9 of 5 from 885 votes (S1 page, as Fights Break Sphere); only S1 compilation + S2 EP1-11 (EP12 missing); franchise ongoing",
 "origin": "CN",
 "summary": "Xiao Yan was once a prodigy of his clan, but three years ago his power mysteriously vanished and his reputation went with it. When his fiancee arrives to break off their engagement, he is pushed to find out what caused his fall and to fight his way back in a world where the strong make the rules.",
 "checked": "2026-10-04",
-"checked_eps": 23
+"checked_eps": 23,
+"skip_seasons": [
+2,
+3,
+8,
+9,
+10
+]
 },
 "bking": {
 "name": "B King",
@@ -4524,11 +4532,11 @@
 "completed": false,
 "rating": 8.9,
 "rating_src": "Anime-Planet x2",
-"note": "Link Click S2 under its Chinese title; only S2 uploaded; S3 airing since Aug 2026 (24 eps, part 2 due 2027); Anime-Planet 4.471 of 5 from 3,274 votes",
+"note": "Link Click copy; hidden with linkclick (S1 region-blocked in India). Link Click S2 under its Chinese title; only S2 uploaded; S3 airing since Aug 2026 (24 eps, part 2 due 2027); Anime-Planet 4.471 of 5 from 3,274 votes",
 "summary": "Cheng Xiaoshi and Lu Guang run the Time Photo Studio, which quietly takes on unusual jobs. Using a photograph, Cheng can enter the body of the person who took it and relive twelve hours of their past, while Lu Guang guides him with information and strict rules against changing history. Their clients' requests draw them into painful secrets and dangers that reach back into their own lives.",
 "checked": "2026-10-05",
 "checked_eps": 12,
-"merge_into": "linkclick"
+"hide": true
 },
 "legendofmartial": {
 "origin": "CN",
@@ -6564,11 +6572,11 @@
 "completed": true,
 "rating": 8.8,
 "rating_src": "Anime-Planet x2",
-"note": "Link Click S1 compilation; Time Agent S1 compilation EP1-11; name uncertain vs key; Anime-Planet 4.408 of 5 from 7,598 votes",
+"note": "Link Click copy; hidden with linkclick (S1 region-blocked in India). Link Click S1 compilation; Time Agent S1 compilation EP1-11; name uncertain vs key; Anime-Planet 4.408 of 5 from 7,598 votes",
 "summary": "Cheng Xiaoshi and Lu Guang run a small photo studio that secretly takes on unusual jobs. Using a photograph, Cheng can enter the body of the person who took it and relive a stretch of their past, while Lu guides him and sets the rules. Clients hire them to learn the truth about moments in their lives, but changing the past is forbidden, and the cases grow darker as they go.",
 "checked": "2026-10-05",
 "checked_eps": 11,
-"merge_into": "linkclick"
+"hide": true
 },
 "asheepinwolfsclothing": {
 "origin": "CN",
@@ -7208,10 +7216,10 @@
 "origin": "CN",
 "name": "Three Kingdoms Kill: Taiping Heavenly Book",
 "completed": true,
-"note": "Based on the Sanguosha (Three Kingdoms Kill) card game; 12 eps in one full-version upload, total not verified; no Anime-Planet entry found; no rating found",
-"summary_status": "unavailable",
-"checked": "2026-09-30",
-"checked_eps": 12
+"note": "Sanguo Sha: Taiping Tianshu (三国杀：太平天书), based on the Sanguosha card game; Foch Film, 2024, 12 x 22 min, finished; 12 eps in one full-version upload (3h35m, shorter than 4h24m listed, likely OP/ED trimmed); no rating found (MAL mirror shows no score, no Anime-Planet entry)",
+"checked": "2026-12-20",
+"checked_eps": 12,
+"summary": "Guo Xiaoye was a talented Sanguosha player until a frame-up got him suspended for two years. Returning for the Grand Prize Challenge with the strategist general Guo Jia at his side, he sets out to clear his name and reach the top, only to stumble on a shocking secret behind the tournament."
 },
 "从妖城死战到诸天封神石荒领衔五行联军改写世界命运": {
 "origin": "CN",
@@ -13490,6 +13498,671 @@
 "name": "Fate Bond System",
 "summary": "In the apocalypse, the lead gains a Fate Bond system tied to the companions he travels with. The stronger his allies become, the stronger he grows in return, so he invests in their growth. Together they cruise along the dangerous apocalypse roads, building strength as a group.",
 "note": "dub pass 2026-12-16: reviewed, kept; summary from upload titles; ai_check: quality"
+},
+"talesofdemonsandgods": {
+"merge_into": "demongods",
+"name": "Tales of Demons and Gods",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Yao Shen Ji; Anime Box free combos EP1-354, same straight numbering as demongods, fills its members-only gaps",
+"checked_eps": 354
+},
+"theswords": {
+"merge_into": "swords",
+"name": "Sword of Coming (The Swords)",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Jian Lai; Anime Box S1 (26) + S2 (27 eps, full season) combos; same season labels as swords",
+"checked_eps": 53
+},
+"versionrenegadeimmortal": {
+"merge_into": "renegadeimmortal",
+"name": "Renegade Immortal",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Xian Ni; Anime Box [Full Version] EP1-71 combo, same numbering, fills EP1 gap",
+"checked_eps": 71
+},
+"snoweaglelord": {
+"merge_into": "legendaryoverlordendlegendaryoverlord",
+"name": "Legendary Overlord (Snow Eagle Lord)",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Xue Ying Ling Zhu; same show as Legendary Overlord key; Anime Box EP1-78 combos, same numbering",
+"checked_eps": 78
+},
+"versionsoninlawthroughtheages": {
+"merge_into": "soninlawthroughtheages",
+"name": "Son-In-Law Through The Ages",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Wu Ying Sanqian Dao; Anime Box EP1-60 numbered straight through (S1 15 eps + S2), target only has EP1-15 in the same numbering, so no double count",
+"checked_eps": 60
+},
+"versionthroneofseal": {
+"merge_into": "throneofseal",
+"name": "Throne of Seal",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Shen Yin Wangzuo; Anime Box EP101-150, same straight-through numbering as throneofseal, fills gaps",
+"checked_eps": 50
+},
+"theoutcast": {
+"merge_into": "outcast",
+"name": "The Outcast",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Yi Ren Zhi Xia S6 (26 eps) from Anime Box; later season goes into outcast",
+"season_as": 6,
+"checked_eps": 26
+},
+"thewestward": {
+"merge_into": "westward",
+"name": "The Westward",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Xi Xing (Nian Fan) S5 EP1-45 from Anime Box; same season label as westward",
+"checked_eps": 45
+},
+"thelegendofgungod": {
+"merge_into": "枪神记",
+"name": "Age of Gunslingers (Qiang Shen Ji)",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Qiang Shen Ji (Gun God); Anime Box EP1-36, same length (9h 33m) and count as the 枪神记 key",
+"checked_eps": 36
+},
+"kingsavatar": {
+"merge_into": "kingsavatars2quanzhigaoshou",
+"name": "The King's Avatar",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Quan Zhi Gao Shou; adds S1 EP1-2 (missing in target) and S3 (29 of 41 eps listed, 12 missing) from Anime Box / Anime Focus-on",
+"checked_eps": 31
+},
+"yuanzun": {
+"merge_into": "元尊",
+"name": "Dragon Prince Yuan",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Yuan Zun; Anime Box EP1-26 combos, same show as 元尊 key",
+"checked_eps": 26
+},
+"versionworldofimmortals": {
+"merge_into": "worldofimmortals",
+"name": "World of Immortals",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Chang Sheng Jie; Anime Box [Full Version] EP1-26, same as worldofimmortals",
+"checked_eps": 26
+},
+"versionsoulland2thepeerlesstangclan": {
+"merge_into": "斗罗大陆2绝世唐门",
+"name": "Soul Land 2: The Peerless Tang Clan",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Douluo Dalu 2 Jueshi Tangmen; Anime Box EP61-84, same straight numbering, fills gaps",
+"checked_eps": 24
+},
+"themeleemage": {
+"merge_into": "meleemage",
+"name": "The Melee Mage",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Anime Box EP1-20 combos, all 20 eps; fills meleemage's members-only gaps",
+"checked_eps": 20
+},
+"mastersmercy": {
+"merge_into": "sparemegreatlord",
+"name": "Spare Me, Great Lord!",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Dawang Raoming 3 (大王饶命 第三季), Anime Box title 'Master's Mercy 3'; identified by season number, Tencent fall 2026 run (16 eps x 24 min, myanimepulse MAL mirror: MAL 8.06 from 1,010 users for S3) and 11 eps x ~24 min uploaded; verify",
+"season_as": 3,
+"checked_eps": 11
+},
+"versionshadowofheaven": {
+"merge_into": "shadowofheaven",
+"name": "Shadow of Heaven",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Tian Ying; Anime Box [Full Version] EP1-20",
+"checked_eps": 20
+},
+"versionthewarofcards": {
+"merge_into": "warofcards",
+"name": "The War of Cards",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Anime Box [Full Version] EP1-13",
+"checked_eps": 13
+},
+"thewarofcards": {
+"merge_into": "warofcards",
+"name": "The War of Cards",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Anime Box EP1-5 combo",
+"checked_eps": 5
+},
+"thefallenmaster": {
+"merge_into": "fallenmaster",
+"name": "The Fallen Master",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Duo Xuan Shi; Anime Box EP1-13 incl. EP1-2 missing from fallenmaster",
+"checked_eps": 13
+},
+"versionanotherjourneytothewest": {
+"merge_into": "anotherjourneytothewest",
+"name": "Another Journey to the West",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Wu Chengen Ji Yao Lu; Anime Box [Full Version] EP1-12, same as target",
+"checked_eps": 12
+},
+"theriseoftwinsouls": {
+"merge_into": "riseoftwinsouls",
+"name": "The Rise of Twin Souls",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Shuangsheng Wu Hun; Anime Box EP1-9",
+"checked_eps": 9
+},
+"purpleriver": {
+"name": "Purple River",
+"rating": 7.31,
+"rating_src": "MAL",
+"completed": true,
+"checked": "2026-12-20",
+"origin": "CN",
+"note": "Zi Chuan; carried over from former key 2purpleriver (MAL 7.31): S1 + S2 (52 eps, finished 2025); now S1 54 + S2 52 uploaded (Anime Box + Tencent official); some uploads pitch membership (gated), verify free access",
+"checked_eps": 106
+},
+"theemperorsstrategy": {
+"name": "The Emperor's Strategy",
+"rating": 6.9,
+"rating_src": "Anime-Planet x2",
+"origin": "CN",
+"completed": true,
+"checked": "2026-12-20",
+"note": "carried over from former key emperorsstrategy: Anime-Planet 3.426 of 5 from 332 votes; 20 eps finished, all 20 uploaded (Anime Box)",
+"checked_eps": 20
+},
+"thestrongestmaleheroever": {
+"name": "The Strongest Male Hero Ever",
+"origin": "CN",
+"completed": false,
+"summary_status": "unavailable",
+"checked": "2026-12-20",
+"note": "carried over from former key strongestmaleheroever: no rating found (no Anime-Planet entry); Anime Box now has EP1-48 incl. the EP1-10 that were missing; likely the same show as live key 史上最强男主角 (Shi Shang Zui Qiang Nan Zhu Jiao, EP1-10 only), which should merge here",
+"checked_eps": 48
+},
+"libashanhexizitang": {
+"name": "Zitang, Strength to Move Mountains",
+"origin": "CN",
+"completed": false,
+"summary_status": "unavailable",
+"checked": "2026-12-20",
+"note": "Li Ba Shan He Xi Zi Tang; facts from live key 力拔山河兮子唐 (hidden there as a Chinese-language upload); this Anime Box upload is MULTI SUB, EP1-20 (short eps, 1h 42m); no rating found; completion unverified",
+"checked_eps": 20
+},
+"spiritualrealmwalker": {
+"name": "Spiritual Realm Walker",
+"origin": "CN",
+"rating": 6.89,
+"rating_src": "MAL",
+"completed": false,
+"checked": "2026-12-20",
+"note": "Lingjing Xingzhe (灵境行者); MAL 6.89 from 111 users (myanimepulse MAL mirror); studio Motion Magic; 24 eps from Sep 2026, airing; 15 uploaded; some uploads pitch membership (gated)",
+"summary": "Zhang Yuanqing picks up a mysterious black card that turns him into a Night Wandering Deity, a spirit walker able to enter strange Spiritual Realms. Each realm is a twisting trial full of danger and puzzles, and he soon finds himself caught in a conspiracy between rival factions of good and evil while trying to survive and grow stronger.",
+"checked_eps": 15
+},
+"anewwayforsanctification": {
+"name": "A New Way for Sanctification",
+"origin": "CN",
+"completed": false,
+"summary_status": "unavailable",
+"checked": "2026-12-20",
+"note": "Hun Zai Mori, Duzi Cheng Xian (混在末日，独自成仙); Tencent show, 11 eps uploaded (Anime Box + Tencent official); no rating found (not on Anime-Planet or myanimepulse via search); some uploads pitch membership (gated)",
+"checked_eps": 11
+},
+"allureofthewarringgoddess": {
+"name": "Allure of the Warring Goddess",
+"origin": "CN",
+"completed": false,
+"summary_status": "unavailable",
+"checked": "2026-12-20",
+"note": "Anime Box EP1-4 singles; no rating found; Chinese title not identified; total 1h 16m; ai_check not run",
+"checked_eps": 4
+},
+"versioniamagreatgod": {
+"hide": true,
+"name": "I Am The Great Immortal",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Wo Shi Da Shenxian; starts mid-story: seasons 1-2 on no tracked channel (Anime Box has S3 EP1-16 only); facts from live key 我是大神仙 (also hidden mid-story)",
+"rating": 7.5,
+"rating_src": "Anime-Planet x2",
+"summary": "A peerless cultivation genius is betrayed and killed by powerful heavenly beings. Thanks to a mysterious Heavenly Book, he wakes up again in his own body at the age of twenty, long before his downfall. With his old knowledge intact but his strength gone, he sets out to rebuild his power and settle the score with those who framed him.",
+"checked_eps": 16
+},
+"iamagreatgod": {
+"hide": true,
+"name": "I Am The Great Immortal",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Wo Shi Da Shenxian; starts mid-story: seasons 1-2 on no tracked channel; S3 EP1-4 singles, duplicate of versioniamagreatgod",
+"rating": 7.5,
+"rating_src": "Anime-Planet x2",
+"summary": "A peerless cultivation genius is betrayed and killed by powerful heavenly beings. Thanks to a mysterious Heavenly Book, he wakes up again in his own body at the age of twenty, long before his downfall. With his old knowledge intact but his strength gone, he sets out to rebuild his power and settle the score with those who framed him.",
+"checked_eps": 4
+},
+"theislandofsiliang": {
+"hide": true,
+"name": "The Island of Siliang",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Juan Si Liang; starts mid-story: season 1 (EP1-15) on no tracked channel; Anime Box has S2 EP16-30 only (same as hidden keys islandofsiliang, islandofsiliangtheislandofsiliang)",
+"rating": 7.7,
+"rating_src": "Anime-Planet x2",
+"summary": "On a mysterious, tightly ordered island, a stubborn girl with no magical powers dreams of becoming a martial artist, though an incident in her childhood has left her an outcast. She wants to leave the island and find her father. Her path crosses with an immortal boy from the fairy realm, and together they are drawn into dangers and secrets hidden beneath the island's calm surface.",
+"checked_eps": 15
+},
+"perfectworldhighlight": {
+"hide": true,
+"name": "Perfect World Highlight",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "highlight reel (EP121-150 highlights), not full episodes; Perfect World is key perfectworld",
+"checked_eps": 30
+},
+"perfectworldanimation": {
+"hide": true,
+"name": "Perfect World Animation Collection",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Animation Collection compilation, not an episode; Perfect World is key perfectworld",
+"checked_eps": 1
+},
+"swallowedstarnewanimation": {
+"hide": true,
+"name": "Swallowed Star New Animation Collection",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "New Animation Collection compilation, not an episode; Swallowed Star is key swallowedstar",
+"checked_eps": 1
+},
+"soulland2newanimation": {
+"hide": true,
+"name": "Soul Land 2 New Animation Collection",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "New Animation Collection compilation, not an episode; Soul Land 2 is key 斗罗大陆2绝世唐门",
+"checked_eps": 1
+},
+"throneofsealnewanimation": {
+"hide": true,
+"name": "Throne of Seal New Animation Collection",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "New Animation Collection compilation, not an episode; Throne of Seal is key throneofseal",
+"checked_eps": 1
+},
+"loveline": {
+"hide": true,
+"name": "Love Line: Wang Lin and Li Mu Wan",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Love Line collection (Renegade Immortal edit), not an episode; Renegade Immortal is key renegadeimmortal",
+"checked_eps": 1
+},
+"renegadeimmortalnewanimation": {
+"hide": true,
+"name": "Renegade Immortal Animation Collection",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Animation Collection item (EP120-123), hidden per rule; Renegade Immortal is key renegadeimmortal",
+"checked_eps": 4
+},
+"theswordss2animation": {
+"hide": true,
+"name": "Sword of Coming Animation Collection",
+"origin": "CN",
+"checked": "2026-12-20",
+"note": "Animation Collection item (S2 EP5-10), hidden per rule; show is key swords",
+"checked_eps": 6
+},
+"btth": {
+"name": "Battle Through the Heavens",
+"origin": "CN",
+"merge_into": "battlethroughtheheavens",
+"completed": false,
+"note": "Doupo Cangqiong (斗破苍穹); Anime Focus-on (Yuewen) copy with continuous numbering EP1-226 plus EP158-178 segments; live key battlethroughtheheavens already holds the show (rating 7.8, Anime-Planet x2), so merge rather than a new main entry; franchise ongoing",
+"checked": "2026-12-20",
+"checked_eps": 253
+},
+"leakedversion": {
+"name": "Battle Through the Heavens",
+"origin": "CN",
+"note": "BTTH episodes labelled leaked/early pre-release copies on Anime Focus-on; hidden: likely not authorized, and inside the range btth already holds",
+"checked": "2026-12-20",
+"checked_eps": 21,
+"hide": true
+},
+"pureedition": {
+"name": "Battle Through the Heavens",
+"origin": "CN",
+"note": "BTTH episodes labelled leaked/early pre-release copies on Anime Focus-on; hidden: likely not authorized, and inside the range btth already holds",
+"checked": "2026-12-20",
+"checked_eps": 7,
+"hide": true
+},
+"exclusivepreemption": {
+"name": "Battle Through the Heavens",
+"origin": "CN",
+"note": "BTTH episodes labelled leaked/early pre-release copies on Anime Focus-on; hidden: likely not authorized, and inside the range btth already holds",
+"checked": "2026-12-20",
+"checked_eps": 5,
+"hide": true
+},
+"temporaryearlyversion": {
+"name": "Battle Through the Heavens",
+"origin": "CN",
+"note": "BTTH episodes labelled leaked/early pre-release copies on Anime Focus-on; hidden: likely not authorized, and inside the range btth already holds",
+"checked": "2026-12-20",
+"checked_eps": 4,
+"hide": true
+},
+"countdown1day": {
+"hide": true,
+"note": "recap of Battle Through the Heavens EP1-207 (Doupo Cangqiong), single 4h upload; not a series",
+"checked": "2026-12-20",
+"checked_eps": 1
+},
+"stellartransformations": {
+"name": "Stellar Transformations",
+"origin": "CN",
+"rating": 7.5,
+"rating_src": "MAL",
+"completed": false,
+"anim": 3,
+"anim_note": "known: Foch Film 3D, stiff in 2018 S1, improved in later seasons",
+"summary": "Qin Yu is the third son of a powerful prince, but he cannot cultivate inner energy like others and turns instead to hardening his body. When a mysterious stone known as the Meteor Tear merges with him, it opens the way to true cultivation, and he sets out on a long climb through ever stronger realms to protect his family and find his place.",
+"note": "Xingchen Bian (星辰变); MAL 7.50 from 4002 users (myanimepulse MAL mirror) (S1, 12 eps 2018, Foch Film); uploads have S1, S6 and S7 only, S2-S5 missing; franchise continuing",
+"checked": "2026-12-20",
+"checked_eps": 52
+},
+"stellartransformations-dub": {
+"hide": true,
+"midstory_checked": "2026-12-20",
+"note": "starts mid-story: English dub of Xingchen Bian (星辰变) S7 only; no dub key has S1-S6 (subbed S1 is in stellartransformations)",
+"checked": "2026-12-20",
+"checked_eps": 12
+},
+"versatilemage": {
+"name": "Versatile Mage",
+"origin": "CN",
+"hide": true,
+"midstory_checked": "2026-12-20",
+"note": "starts mid-story: Quanzhi Fashi (全职法师) S1-S5 missing; 'Season 1' here is the Special Chapter (Tebie Pian), then S6 and S7; no live key has S1 (MAL 7.16 from 66,088 users for S1, myanimepulse MAL mirror)",
+"checked": "2026-12-20",
+"checked_eps": 30
+},
+"martialpeak": {
+"name": "Martial Peak",
+"origin": "CN",
+"rating": 7.2,
+"rating_src": "MAL",
+"completed": true,
+"summary": "Yang Kai is a lowly trial disciple of the Lingxiao Pavilion, sidelined because of his poor talent and given three years to prove himself or be expelled. A strange black book he finds opens an unexpected path to power, and he begins pushing himself through brutal trials to climb the martial ladder and reach its peak.",
+"note": "Wu Lian Dianfeng (武炼巅峰); MAL 7.20 from 450 users (myanimepulse MAL mirror); 48 x 13 min 2024 series (CG Year), finished; 48 uploaded",
+"checked": "2026-12-20",
+"checked_eps": 48
+},
+"staylowprofilesectchief": {
+"name": "Stay Low Profile, Sect Chief",
+"origin": "CN",
+"completed": false,
+"summary": "When demonic cultivators storm the Mo Sect during a snowstorm, Lu Chaoge loses the people closest to him and is left facing death. A mysterious system awakens in him at the last moment, and he survives to lead what remains of the sect, quietly building its strength while trying not to draw attention.",
+"note": "Zhangmen Didiao Dian (掌门低调点); no rating found (MAL mirror shows no score yet); 2026, Zhonghui Donghua, still airing; 40 eps uploaded",
+"checked": "2026-12-20",
+"checked_eps": 40
+},
+"allhailthesectleader": {
+"name": "All Hail the Sect Leader",
+"origin": "CN",
+"rating": 6.85,
+"rating_src": "MAL",
+"completed": true,
+"summary": "Jun Changxiao arrives on the Xingyun Continent with a system and inherits a tiny, forgotten sect. The system gives him a hundred years to turn it into the strongest sect on the continent and gather a hundred thousand disciples, so he sets about recruiting unusual geniuses and outmaneuvering rival sects.",
+"note": "Wangu Zui Qiang Zong (万古最强宗), aka The Strongest Sect of All Ages; MAL 6.85 from 199 users (myanimepulse MAL mirror); 36 x 12 min, 2024, Ruo Hong Culture, finished; 36 uploaded",
+"checked": "2026-12-20",
+"checked_eps": 36
+},
+"lovestoryofcatspirit": {
+"name": "The Love Story of Cat Spirit",
+"origin": "CN",
+"rating": 6.64,
+"rating_src": "MAL",
+"completed": true,
+"summary": "A cat spirit with a split personality is reborn with the memories of her previous life, including the man she loved and who she believes betrayed her. She sets out to take revenge on him, but the closer she gets, the more she finds herself drawn to him again.",
+"note": "Maoyao de Youhuo (猫妖的诱惑); MAL 6.64 from 316 users (myanimepulse MAL mirror); 20 eps, 2018, Rocen, finished; 20 uploaded",
+"checked": "2026-12-20",
+"checked_eps": 20
+},
+"southseatomb": {
+"name": "Candle in the Tomb: South Sea Tomb",
+"origin": "CN",
+"completed": true,
+"summary": "Tomb raider Hu Bayi and his companions are hired by Professor Chen to sail to Coral Temple Island in the South China Sea. Searching for the Qin Emperor's Bone Mirror with the help of local divers, they end up in Guixu, a place full of ancient secrets and danger.",
+"note": "Gui Chui Deng zhi Nanhai Guixu (鬼吹灯之南海归墟); no rating found (MAL mirror shows no score); 17 x 18 min, 2025, Original Force and Wonder Cat Animation, finished; 17 uploaded; not the live-action drama of the same English name",
+"checked": "2026-12-20",
+"checked_eps": 17
+},
+"evilthegeniusdoll": {
+"name": "Aguu: Genius Dolls",
+"origin": "JP",
+"rating": 5.36,
+"rating_src": "MAL",
+"completed": true,
+"summary": "At an elite academy, a missing genius becomes a secret that powerful people want buried. Students caught up in the mystery discover that dolls can grant extraordinary talent at a price, and as rivalry and ambition grow, they are pulled into a dark contest over who controls that power.",
+"note": "Agu: Tensai Ningyou (悪偶 天才人形), Studio Deen 2018 anime adapting a Chinese manhua; MAL 5.36 from 2416 users (myanimepulse MAL mirror); 12 eps, finished; 12 uploaded (Chinese-audio upload)",
+"checked": "2026-12-20",
+"checked_eps": 12
+},
+"worldsbestmartialartist": {
+"name": "World's Best Martial Artist",
+"origin": "CN",
+"rating": 7.05,
+"rating_src": "MAL",
+"completed": true,
+"summary": "Fang Ping, a 28-year-old, wakes up in his 18-year-old body in a parallel 2008 where martial artists hold the highest status in society. Determined to make the most of his second chance, he starts training for the martial arts university exams and sets out to rise through a world built on strength.",
+"note": "Quanqiu Gao Wu (全球高武); MAL 7.05 from 520 users (myanimepulse MAL mirror); 16 x 19 min, 2024, Wawayu Animation, finished; 16 uploaded (labelled Remake)",
+"checked": "2026-12-20",
+"checked_eps": 16
+},
+"silverguardian": {
+"name": "The Silver Guardian",
+"origin": "CN",
+"rating": 6.19,
+"rating_src": "MAL",
+"completed": true,
+"summary": "Suigin Riku is a poor student at an elite academy who works several part-time jobs to pay his tuition and relaxes by playing the online game Grave Buster. When the girl he cares about, Rei, is taken into the game's world, he takes up the role of grave guardian to fight his way in and rescue her.",
+"note": "Yin zhi Shoumu Ren (银之守墓人), Haoliners Chinese-Japanese co-production; MAL 6.19 from 46740 users (myanimepulse MAL mirror) (S1, 2017); 24 uploaded = S1 and S2 (12 + 12 short eps), both finished",
+"checked": "2026-12-20",
+"checked_eps": 24
+},
+"我家大师兄有点靠谱": {
+"name": "What's Wrong with My Big Brother",
+"origin": "CN",
+"merge_into": "whatswrongwithmybigbrother",
+"season_as": 3,
+"midstory_checked": "2026-12-20",
+"note": "Wojia Da Shixiong You Dian Kaopu (我家大师兄有点靠谱) = What's Wrong with My Big Brother S3 (MAL 6.80 from 305 users, myanimepulse MAL mirror; 13 x 18 min, 2023, UKA, finished); Bilibili ENGSUB EP1-13 compilation; scan flags lock gated: possibly members-only, verify before showing",
+"checked": "2026-12-20",
+"checked_eps": 13
+},
+"releasethatwitch": {
+"name": "Release That Witch",
+"origin": "CN",
+"rating": 8.18,
+"rating_src": "MAL",
+"completed": true,
+"anim_tried": "2026-12-20",
+"summary": "A modern engineer dies and wakes up as Roland, the unwanted fourth prince of Graycastle, exiled to a remote frontier town. When he saves a young witch named Anna from execution and learns that magic is real, he starts sheltering witches and using his knowledge of science to build up his small territory.",
+"note": "Fangkai Nage Nuwu (放开那个女巫); MAL 8.18 from 16604 users (myanimepulse MAL mirror); 8 x 26 min, 2026, Thundray, finished; 8 uploaded; anim not graded (no visual reviews seen)",
+"checked": "2026-12-20",
+"checked_eps": 8
+},
+"mysterioustreasures": {
+"name": "Mysterious Treasures",
+"origin": "CN",
+"rating": 6.26,
+"rating_src": "MAL",
+"completed": true,
+"summary": "Fang Yi is a modern-day Taoist who discovers he can sense the history and value hidden in antiques and relics. Using this gift, he enters the world of collecting, deals with forgers and rivals, and leads his friends toward bigger finds.",
+"note": "Shen Cang (神藏); MAL 6.26 from 152 users (myanimepulse MAL mirror); 12 x 20 min, 2023, Dancing CG Studio, finished; 12 uploaded",
+"checked": "2026-12-20",
+"checked_eps": 12
+},
+"crownedfromthestart": {
+"name": "Crowned from the Start",
+"origin": "CN",
+"rating": 6.33,
+"rating_src": "MAL",
+"completed": true,
+"summary": "In 2063 the world has entered a gaming era where in-game strength shapes real life. Young Ye Hao awakens a legendary account that turns his family's fortunes around, and he uses it to fight monsters from another world while uncovering a conspiracy that threatens everything.",
+"note": "Kaiju Jiu You Wangzhe Zhanghao (开局就有王者账号); MAL 6.33 from 191 users (myanimepulse MAL mirror); 12 x 14 min, 2025, finished; 12 uploaded",
+"checked": "2026-12-20",
+"checked_eps": 12
+},
+"bravewitches": {
+"name": "Brave Witches",
+"origin": "JP",
+"rating": 6.81,
+"rating_src": "MAL",
+"completed": false,
+"summary": "In an alternate world war against the alien Neuroi, Hikari Karibuchi longs to follow her ace sister Takami into battle. When Takami is wounded, Hikari ends up joining the 502nd Joint Fighter Wing in Europe, where she must prove she belongs among its elite witches.",
+"note": "MAL 6.81 from 22889 users (myanimepulse MAL mirror); 12 eps, 2016, Silver Link, finished; only EP1-6 uploaded (Muse Asia)",
+"checked": "2026-12-20",
+"checked_eps": 6
+},
+"demonring": {
+"name": "The Demon Ring",
+"origin": "CN",
+"rating": 6.02,
+"rating_src": "MAL",
+"completed": true,
+"summary": "College freshman Zhou Xiaoan puts on a ring of unknown origin and finds a monstrous demon living inside it. The ring drags him into a hidden world of blood demons, heart-eating zombies and suspicious Taoist priests, and he must learn to use its power to survive.",
+"note": "Jie Mo Ren (戒魔人), aka The Devil Ring; MAL 6.02 from 1942 users (myanimepulse MAL mirror); 14 x 13 min, 2016, finished; 14 uploaded (labelled Remake); later seasons not checked",
+"checked": "2026-12-20",
+"checked_eps": 14
+},
+"chinesethriller": {
+"name": "Chinese Thriller",
+"origin": "CN",
+"completed": false,
+"summary_status": "unavailable",
+"note": "no rating found; identity unconfirmed, possibly Zhongguo Jingqi Xiansheng (中国惊奇先生, 63 x 11 min, MAL 6.11) of which only 10 short eps would be here; 10 eps, 1h17m",
+"checked": "2026-12-20",
+"checked_eps": 10
+},
+"live:He Can Engrave ANY Magic!": {
+"checked": "2026-12-20",
+"summary": "A student at a magic academy awakens an SSS-rank talent that lets him engrave any spell he encounters. His ability quickly shocks teachers and classmates who expected little from him. He uses it to grow stronger and rise to the top of the academy.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: ai; suspected same story as live:Can Imprint Every Spell! Rare Talent (YuErYY, 4h 16m); this copy is longer",
+"name": "He Can Engrave Any Magic"
+},
+"live:He Pulled One Lucky Spin and Unlocked GOD-Tier Powers!": {
+"checked": "2026-12-20",
+"summary": "The lead gets a single lucky spin on a reward system and comes away with god-tier powers. What was an ordinary life turns into a rapid climb as his new abilities set him apart. He uses the gift to grow stronger and face the challenges and rivals that follow.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality",
+"name": "One Lucky Spin, God-Tier Powers"
+},
+"live:Can Imprint Every Spell! Rare Talent": {
+"checked": "2026-12-20",
+"summary": "The lead awakens a rare talent that lets him imprint and copy any spell he sees. He teams up with gifted prodigies and uses copied magic to escape one dangerous situation after another. His goal is to grow strong enough to break through every peril standing in his way.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality; suspected same story as live:He Can Engrave ANY Magic! (Legend-Anime, 16h 57m, longer); not hidden pending coordinator check",
+"name": "Imprint Every Spell"
+},
+"live:Everyone Awakens a Power": {
+"checked": "2026-12-20",
+"summary": "In a world where everyone awakens a special power, the lead unlocks an SSS-rank power tied to Original Sin. Others may not understand what he has received, but it is far stronger than any ordinary talent. He uses it to rise above the people around him and take on greater threats.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality",
+"name": "Everyone Awakens a Power, I Got Original Sin"
+},
+"live:Unlocks Perception Amp! Breathing Boosts His Power": {
+"checked": "2026-12-20",
+"summary": "The lead unlocks a perception amplification ability, and every breath he takes makes him a little stronger. With mutated alien creatures threatening the world, he turns this steady growth into fighting strength. His goal is to battle the mutants and protect everyone around him.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality",
+"name": "Perception Amp"
+},
+"live:I Grew From a Blinded Outcast to the Supreme Chaos Demon Lord!": {
+"checked": "2026-12-20",
+"summary": "Blinded and cast out by those around him, the lead seems to have lost everything. He slowly gains a path to power linked to chaos and grows from a despised outcast into a feared figure. His story follows his climb toward becoming the supreme Chaos Demon Lord.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality; NeonLore one-shot story compilation",
+"name": "From Blinded Outcast to Chaos Demon Lord"
+},
+"live:Awakens a Unique Talent": {
+"checked": "2026-12-20",
+"summary": "The lead awakens a unique talent tied to a supreme spear cultivation art. Training with the spear, he grows stronger step by step as threats to the world mount. His goal is to master the art and use it to save the world.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality",
+"name": "Supreme Spear Cultivation Art"
+},
+"live:Everyone Mocked His Sword": {
+"checked": "2026-12-20",
+"summary": "The lead is ridiculed by everyone because of his seemingly useless sword. That changes when he awakens an SSS-rank Sword God power hidden within it. He sets out to prove his doubters wrong and climb to the top with his blade.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality",
+"name": "Everyone Mocked His Sword"
+},
+"live:Awakens as the Weakest F-Rank Black Ant! Hive Mind": {
+"checked": "2026-12-20",
+"summary": "The lead awakens as a black ant, the weakest F-rank form there is. His hive mind ability lets him command an ever-growing swarm as a single force. With his army behind him, he fights toward a confrontation with an abyss boss.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality; check for overlap with live:They Mocked His F-Rank Ant (different wording, likely separate)",
+"name": "Weakest F-Rank Black Ant: Hive Mind"
+},
+"live:I Impulsively Married My Office Rival!": {
+"checked": "2026-12-20",
+"summary": "Two office rivals who constantly clash end up married on an impulse. They agree to a 30-day arrangement and have to live and work alongside each other every day. Over that month they grow and slowly discover feelings for each other.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality; NeonLore one-shot romance story, not an action series",
+"name": "I Impulsively Married My Office Rival"
+},
+"live:Dumped by My Girlfriend": {
+"checked": "2026-12-20",
+"summary": "After his girlfriend dumps him, the lead awakens a power that lets him forge gods. What looked like the lowest point of his life becomes the start of his rise. He uses his new ability to grow stronger and show the people who looked down on him what he can do.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality",
+"name": "Dumped by My Girlfriend, I Forge Gods"
+},
+"live:God-Tier Talent Unlocked! Slay Monsters, Collect Better Souls": {
+"checked": "2026-12-20",
+"summary": "The lead unlocks a god-tier talent that lets him collect souls from the monsters he slays. Better souls strengthen his companion blade, so every battle makes the pair more powerful. He keeps hunting stronger monsters to push his weapon and himself further.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality",
+"name": "Slay Monsters, Collect Souls"
+},
+"live:Awakens Trash Class Necromancer! Infinite Merge System": {
+"checked": "2026-12-20",
+"summary": "The lead awakens as a necromancer, a class everyone treats as trash. His infinite merge system lets him combine undead minions into stronger forms, building a loyal undead army. With it he stages a big comeback against those who wrote him off.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality; check for overlap with live:F-Rank Necromancer Awakens! (class change vs merge system, likely separate)",
+"name": "Trash Class Necromancer: Infinite Merge"
+},
+"live:Buys a Dying Little Snake": {
+"checked": "2026-12-20",
+"summary": "The lead buys a dying little snake that nobody else wants. A divine scroll lets him upgrade it step by step until it becomes a dragon. With his companion growing ever stronger, he takes on and defeats one powerful master after another.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: quality",
+"name": "The Dying Little Snake"
+},
+"live:He Can Respawn Forever!": {
+"checked": "2026-12-20",
+"summary": "The lead has infinite lives and returns every time he dies. Using death as a tool, he studies each defeat, adjusts his approach and keeps getting stronger with every attempt. This endless respawning makes him almost impossible for his enemies to stop.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: ai; suspected same story as live:Infinite Respawn! Grinds Dungeons for Combat EXP (YuErYY, 3h 21m); this copy is slightly longer",
+"name": "He Can Respawn Forever"
+},
+"live:Dumped for His “Useless” Class": {
+"checked": "2026-12-20",
+"summary": "The lead is dumped because his class is seen as useless. He then unlocks infinite summon evolution, letting his summoned creatures keep evolving without limit. He builds up an evolving army of summons to prove that his class is far from worthless.",
+"note": "dub pass 2026-12-20: reviewed, kept; summary from upload titles; ai_check: ai",
+"name": "Dumped for His Useless Class"
 }
 }
 }

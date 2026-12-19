@@ -102,7 +102,7 @@ def parse(title, dur):
     if m:
         a = int(m.group(1) or m.group(3) or m.group(4))
         b = int(m.group(2)) if m.group(2) else a
-        if b < a or b - a > 200:
+        if b < a or b - a > 1000:  # big combos (EP1-253, EP101-520) are real
             b = a
     elif full:
         a = b = 0
